@@ -5287,6 +5287,20 @@
     },
     {
         "id": null,
+        "name": "CanalCosta (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Canalda 26 HD [Not 24/7]",
         "servers": [
             {
@@ -6253,15 +6267,15 @@
     },
     {
         "id": null,
-        "name": "Cartoon Network Latin America Brazil (720p) [Geo-blocked]",
+        "name": "Cartoon Network Latin America Brazil",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8"
+                "link": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8"
+                "link": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
             }
         ]
     },
@@ -14079,6 +14093,20 @@
     },
     {
         "id": null,
+        "name": "Condavision (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://5f71743aa95e4.streamlock.net:1936/Condavision/endirecto/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://5f71743aa95e4.streamlock.net:1936/Condavision/endirecto/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Conecta Mais TV (720p)",
         "servers": [
             {
@@ -15115,15 +15143,15 @@
     },
     {
         "id": null,
-        "name": "Crime + Investigation Polsat (576i)",
+        "name": "Crime + Investigation Polsat (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://92.114.85.87:8015/play/a00d/index.m3u8"
+                "link": "http://185.227.34.179:8080/ci_polsat_hd/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://92.114.85.87:8015/play/a00d/index.m3u8"
+                "link": "http://185.227.34.179:8080/ci_polsat_hd/index.m3u8"
             }
         ]
     },
@@ -15931,11 +15959,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8"
+                "link": "https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8"
+                "link": "https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8"
             }
         ]
     },

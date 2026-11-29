@@ -631,6 +631,20 @@
     },
     {
         "id": null,
+        "name": "Fast Sports 1 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://s7.merlive.am/Fastsports/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://s7.merlive.am/Fastsports/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Fast TV (720p)",
         "servers": [
             {
@@ -948,6 +962,20 @@
             {
                 "name": "URL",
                 "link": "https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "FEVA TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d3c1w351ahk83d.cloudfront.net/scheduler/scheduleMaster/416.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d3c1w351ahk83d.cloudfront.net/scheduler/scheduleMaster/416.m3u8"
             }
         ]
     },
@@ -1634,6 +1662,20 @@
             {
                 "name": "URL",
                 "link": "https://media.finest.tv/hls/live.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "FINTECH.TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://ftv247iovescdn1.fintech.tv/hls/main.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://ftv247iovescdn1.fintech.tv/hls/main.m3u8"
             }
         ]
     },

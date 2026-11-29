@@ -2861,11 +2861,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://15.204.246.24:8080/PlusTLTHD/index.m3u8"
+                "link": "http://190.181.61.93:8000/play/a007/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://15.204.246.24:8080/PlusTLTHD/index.m3u8"
+                "link": "http://190.181.61.93:8000/play/a007/index.m3u8"
             }
         ]
     },
@@ -8625,6 +8625,20 @@
     },
     {
         "id": null,
+        "name": "Polsat Sport Premium 1",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://46.149.222.219:18002/polsatsportpremium1"
+            },
+            {
+                "name": "URL",
+                "link": "http://46.149.222.219:18002/polsatsportpremium1"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Polsat Sport Premium 1 FHD PL",
         "servers": [
             {
@@ -8634,6 +8648,20 @@
             {
                 "name": "URL",
                 "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Premium%201%20FHD%20PL&code=&user=cdnlivetv&plan=free"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Polsat Sport Premium 2",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://46.149.222.219:18002/polsatsportpremium2"
+            },
+            {
+                "name": "URL",
+                "link": "http://46.149.222.219:18002/polsatsportpremium2"
             }
         ]
     },
@@ -10904,6 +10932,20 @@
             {
                 "name": "URL",
                 "link": "https://streamer.zapitv.com/PTV-granada/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "PTV Home",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62"
+            },
+            {
+                "name": "URL",
+                "link": "http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62"
             }
         ]
     },
