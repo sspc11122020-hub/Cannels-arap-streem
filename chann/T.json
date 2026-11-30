@@ -1653,6 +1653,20 @@
     },
     {
         "id": null,
+        "name": "TEF",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://tef.servertv.online:3268/live/teflive.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://tef.servertv.online:3268/live/teflive.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Tegar TV Lampung (480p)",
         "servers": [
             {
@@ -11383,7 +11397,21 @@
     },
     {
         "id": null,
-        "name": "TTV (720p)",
+        "name": "TTV (Poland) (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://91.226.96.110:5555/TTV/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://91.226.96.110:5555/TTV/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TTV (Taiwan) (720p)",
         "servers": [
             {
                 "name": "Main Server",
@@ -12045,15 +12073,15 @@
     },
     {
         "id": null,
-        "name": "TV 42",
+        "name": "TV 42 (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://canli.tv42.com.tr/memfs/d936e417-c4bd-4d42-89a2-02f289892d1d.m3u8"
+                "link": "https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://canli.tv42.com.tr/memfs/d936e417-c4bd-4d42-89a2-02f289892d1d.m3u8"
+                "link": "https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8"
             }
         ]
     },
@@ -12810,6 +12838,20 @@
             {
                 "name": "URL",
                 "link": "https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TV Caravelas (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8"
             }
         ]
     },
@@ -16763,6 +16805,20 @@
     },
     {
         "id": null,
+        "name": "TV3 (Ghana) (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn.adesaplus.com/TV3/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn.adesaplus.com/TV3/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "TV3 (Samoa) (720p) [Not 24/7]",
         "servers": [
             {
@@ -18919,6 +18975,34 @@
     },
     {
         "id": null,
+        "name": "TVN 7 (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://91.226.96.110:5555/tvn7/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://91.226.96.110:5555/tvn7/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TVN Fabula (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://91.226.96.110:5555/tvnfabula/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://91.226.96.110:5555/tvnfabula/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "TVN News (576p)",
         "servers": [
             {
@@ -18933,7 +19017,35 @@
     },
     {
         "id": null,
-        "name": "TVN24 (720p) [Not 24/7]",
+        "name": "TVN Style (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://91.226.96.110:5555/tvnstyle/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://91.226.96.110:5555/tvnstyle/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TVN Turbo (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://91.226.96.110:5555/tvnturbo/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://91.226.96.110:5555/tvnturbo/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TVN24 (Dominican Republic) (720p) [Not 24/7]",
         "servers": [
             {
                 "name": "Main Server",
@@ -18942,6 +19054,20 @@
             {
                 "name": "URL",
                 "link": "https://edge.essastream.com/vozzmedia/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TVN24 (Poland) (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://91.226.96.110:5555/tvn24/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://91.226.96.110:5555/tvn24/index.m3u8"
             }
         ]
     },

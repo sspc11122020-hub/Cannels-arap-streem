@@ -3743,6 +3743,20 @@
     },
     {
         "id": null,
+        "name": "Discovery Channel (Poland)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://46.149.222.219:18002/discoverychannel"
+            },
+            {
+                "name": "URL",
+                "link": "http://46.149.222.219:18002/discoverychannel"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Discovery Channel (Romania) (576i)",
         "servers": [
             {
@@ -5838,6 +5852,20 @@
             {
                 "name": "URL",
                 "link": "https://lb1-live-mv.v2h-cdn.com/hls/fdee/mvmalldd/mvmalldd.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Dream Channel (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8"
             }
         ]
     },

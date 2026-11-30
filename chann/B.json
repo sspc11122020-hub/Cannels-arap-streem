@@ -3959,6 +3959,20 @@
     },
     {
         "id": null,
+        "name": "Belle Amie (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://93.86.254.37:52935/live/web/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://93.86.254.37:52935/live/web/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Belsat TV",
         "servers": [
             {
@@ -6465,6 +6479,20 @@
     },
     {
         "id": null,
+        "name": "Boom (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Boomerang",
         "servers": [
             {
@@ -6488,20 +6516,6 @@
             {
                 "name": "URL",
                 "link": "http://41.205.93.154/BOOMERANG/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Boomerang (Thailand)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8"
             }
         ]
     },
@@ -7958,6 +7972,20 @@
             {
                 "name": "URL",
                 "link": "https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "BurrianaTeVe (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8"
             }
         ]
     },
