@@ -2745,15 +2745,15 @@
     },
     {
         "id": null,
-        "name": "Ishwar Bhakti TV (720p)",
+        "name": "Ishwar Bhakti TV (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8"
+                "link": "https://mumt05.tangotv.in/87NeALx2ISHWARBHAKTI/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8"
+                "link": "https://mumt05.tangotv.in/87NeALx2ISHWARBHAKTI/index.m3u8"
             }
         ]
     },
@@ -3116,6 +3116,20 @@
             {
                 "name": "URL",
                 "link": "https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ITN (576p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://str001.peotv.lk/ndrm/live/itn/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://str001.peotv.lk/ndrm/live/itn/master.m3u8"
             }
         ]
     },

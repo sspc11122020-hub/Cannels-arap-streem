@@ -2909,6 +2909,20 @@
     },
     {
         "id": null,
+        "name": "Live 7 TV (720p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Live Music",
         "servers": [
             {
@@ -3534,6 +3548,20 @@
             {
                 "name": "URL",
                 "link": "https://jmp2.uk/plu-5f1aca8310a30e00074fab92.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Lost Cartoon Treasures (480p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8"
             }
         ]
     },

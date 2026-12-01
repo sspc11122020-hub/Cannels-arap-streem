@@ -7093,20 +7093,6 @@
     },
     {
         "id": null,
-        "name": "Thraki Net TV (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://cdn.onestreaming.com/thrakinettv/thrakinettv/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://cdn.onestreaming.com/thrakinettv/thrakinettv/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Three's Company",
         "servers": [
             {
@@ -7681,6 +7667,20 @@
     },
     {
         "id": null,
+        "name": "TL+ (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Tlaxcala TV (360p) [Not 24/7]",
         "servers": [
             {
@@ -8128,6 +8128,20 @@
             {
                 "name": "URL",
                 "link": "https://ss2.tvrdomi.com:1936/nuevaisabelatv/nuevaisabelatv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TNL TV (576p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8"
             }
         ]
     },
@@ -9172,6 +9186,20 @@
             {
                 "name": "URL",
                 "link": "http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Toon Time (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8"
             }
         ]
     },
@@ -11849,7 +11877,21 @@
     },
     {
         "id": null,
-        "name": "TV 1 (720p)",
+        "name": "TV 1 (Bulgaria) (720p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://tv1.cloudcdn.bg/temp/livestream.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://tv1.cloudcdn.bg/temp/livestream.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TV 1 (Turkiye) (720p)",
         "servers": [
             {
                 "name": "Main Server",
@@ -13230,6 +13272,20 @@
             {
                 "name": "URL",
                 "link": "http://canli.tvden.com.tr/hls/live.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TV Derana (576p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://str001.peotv.lk/ndrm/live/derana/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://str001.peotv.lk/ndrm/live/derana/master.m3u8"
             }
         ]
     },
@@ -15615,6 +15671,20 @@
     },
     {
         "id": null,
+        "name": "TV Shumen",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://109.104.223.124/hls/stream1.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://109.104.223.124/hls/stream1.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "TV Sim Cachoeiro (720p)",
         "servers": [
             {
@@ -17556,6 +17626,20 @@
             {
                 "name": "URL",
                 "link": "https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TV7 Kharkiv (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8"
             }
         ]
     },

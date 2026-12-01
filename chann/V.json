@@ -393,6 +393,20 @@
     },
     {
         "id": null,
+        "name": "Vantage Base (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://hls.lulzy.eu/vbase_1080/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://hls.lulzy.eu/vbase_1080/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Vantage Classic (720p)",
         "servers": [
             {
@@ -3426,20 +3440,6 @@
             {
                 "name": "URL",
                 "link": "https://lb.iptvnetwork.net/ls28/10038/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "VTU (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://lbgo.bozztv.com/ssh101/ssh101/afghantheatretv/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://lbgo.bozztv.com/ssh101/ssh101/afghantheatretv/playlist.m3u8"
             }
         ]
     },

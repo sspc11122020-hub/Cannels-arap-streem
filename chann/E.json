@@ -2297,20 +2297,6 @@
     },
     {
         "id": null,
-        "name": "Epirus TV1 (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://rtmp.win:3929/live/epiruslive.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://rtmp.win:3929/live/epiruslive.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "EPlanet TV",
         "servers": [
             {
@@ -2334,6 +2320,20 @@
             {
                 "name": "URL",
                 "link": "https://tvnow247.top/embed/18-plus-18-alt12"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Epsilon TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://neon.streams.gr:8081/epsilontv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://neon.streams.gr:8081/epsilontv/index.m3u8"
             }
         ]
     },
@@ -2431,11 +2431,25 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8"
+                "link": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd"
             },
             {
                 "name": "URL",
-                "link": "https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8"
+                "link": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ERT Kids (1080p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd"
+            },
+            {
+                "name": "URL",
+                "link": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd"
             }
         ]
     },
@@ -2450,20 +2464,6 @@
             {
                 "name": "URL",
                 "link": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "ERT3 (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/index.m3u8"
             }
         ]
     },
@@ -3636,20 +3636,6 @@
             {
                 "name": "URL",
                 "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20HD%20US&code=&user=cdnlivetv&plan=free"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "ESPN Latin America (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8"
             }
         ]
     },
@@ -4833,15 +4819,15 @@
     },
     {
         "id": null,
-        "name": "Euro TV (Greece) (432p)",
+        "name": "Euro TV (Greece) (480p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://lbgo.bozztv.com/ssh101/ssh101/eurotvlive/playlist.m3u8"
+                "link": "https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://lbgo.bozztv.com/ssh101/ssh101/eurotvlive/playlist.m3u8"
+                "link": "https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8"
             }
         ]
     },

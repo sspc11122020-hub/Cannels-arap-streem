@@ -351,6 +351,20 @@
     },
     {
         "id": null,
+        "name": "PanerexTV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://owncast.rudd-adhara.ts.net/hls/stream.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://owncast.rudd-adhara.ts.net/hls/stream.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Panico (576p)",
         "servers": [
             {
@@ -10249,6 +10263,20 @@
     },
     {
         "id": null,
+        "name": "Primired (1080p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Primitivos TV (720p)",
         "servers": [
             {
@@ -11198,20 +11226,6 @@
             {
                 "name": "URL",
                 "link": "https://punjabplustv.akamaized.net/punjabplustv/master.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Punjabi Beats HD (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://mumt01.tangotv.in/O5aw8Zn3STVHARYANANEWS/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://mumt01.tangotv.in/O5aw8Zn3STVHARYANANEWS/index.m3u8"
             }
         ]
     },

@@ -617,15 +617,15 @@
     },
     {
         "id": null,
-        "name": "Harvest TV (1080p)",
+        "name": "Harvest TV (720p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://mumbai-edge.smartplaytv.in/HarvestTV/index.m3u8"
+                "link": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d511efc86a0.sdp/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://mumbai-edge.smartplaytv.in/HarvestTV/index.m3u8"
+                "link": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d511efc86a0.sdp/index.m3u8"
             }
         ]
     },
@@ -1541,6 +1541,20 @@
     },
     {
         "id": null,
+        "name": "HGTV (Germany)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://46.244.99.71:8181/stream/18/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://46.244.99.71:8181/stream/18/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "HGTV (Hungary)",
         "servers": [
             {
@@ -1821,15 +1835,29 @@
     },
     {
         "id": null,
-        "name": "Hindu Dharmam (1080p)",
+        "name": "Hindu Dharmam (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://mumbai-edge.smartplaytv.in/Hindudharmam/index.m3u8"
+                "link": "https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://mumbai-edge.smartplaytv.in/Hindudharmam/index.m3u8"
+                "link": "https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Hir TV",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8"
             }
         ]
     },
@@ -3305,15 +3333,15 @@
     },
     {
         "id": null,
-        "name": "Hosanna TV Hindi (720p)",
+        "name": "Hosanna TV Hindi",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://mumbai-edge.smartplaytv.in/HosannaTV/index.m3u8"
+                "link": "https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://mumbai-edge.smartplaytv.in/HosannaTV/index.m3u8"
+                "link": "https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8"
             }
         ]
     },

@@ -453,20 +453,6 @@
     },
     {
         "id": null,
-        "name": "Zee Bangla (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://103.16.24.4:8083/10.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://103.16.24.4:8083/10.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Zee Bangla HD (720p)",
         "servers": [
             {
@@ -775,43 +761,15 @@
     },
     {
         "id": null,
-        "name": "Zee Tamil (576p) [Geo-blocked]",
+        "name": "Zee Telugu HD (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://ev-eu-hw-fast-mpd.starzplayarabia.com/Zee_Tamil/dash/drm/index.mpd"
+                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://ev-eu-hw-fast-mpd.starzplayarabia.com/Zee_Tamil/dash/drm/index.mpd"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Zee Tamil HD (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Zee Telugu HD (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8"
+                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8"
             }
         ]
     },

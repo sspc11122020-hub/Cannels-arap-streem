@@ -1293,6 +1293,20 @@
     },
     {
         "id": null,
+        "name": "Malabar Channel Live (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Malabar Plus (720p)",
         "servers": [
             {
@@ -1666,20 +1680,6 @@
             {
                 "name": "URL",
                 "link": "https://cdn.pishow.tv/ott/live/1011/master.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Manoranjan Movies (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://163.61.226.31:9981/stream/channelid/509213855?profile=pass"
-            },
-            {
-                "name": "URL",
-                "link": "http://163.61.226.31:9981/stream/channelid/509213855?profile=pass"
             }
         ]
     },
@@ -4135,6 +4135,20 @@
     },
     {
         "id": null,
+        "name": "Mega News (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Mega TV (Paraguay) (1080p)",
         "servers": [
             {
@@ -4550,20 +4564,6 @@
             {
                 "name": "URL",
                 "link": "https://d2ycaxub5x98iw.cloudfront.net/nlpo/clr-nlpo/merwetv/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Mesogeios TV (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://rtmp.win:3793/live/mesogeiostvlive.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://rtmp.win:3793/live/mesogeiostvlive.m3u8"
             }
         ]
     },
@@ -6720,6 +6720,20 @@
             {
                 "name": "URL",
                 "link": "https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Moj TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://mojhls.wns.live/hls/stream.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://mojhls.wns.live/hls/stream.m3u8"
             }
         ]
     },

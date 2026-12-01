@@ -439,11 +439,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://163.61.226.31:9981/stream/channelid/565086134?profile=pass"
+                "link": "https://cdn.pishow.tv/ott/live/1454/master.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://163.61.226.31:9981/stream/channelid/565086134?profile=pass"
+                "link": "https://cdn.pishow.tv/ott/live/1454/master.m3u8"
             }
         ]
     },
@@ -967,43 +967,43 @@
     },
     {
         "id": null,
-        "name": "ABC News Live 3 (720p)",
+        "name": "ABC News Live 3 (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master.m3u8"
+                "link": "https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master.m3u8"
+                "link": "https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8"
             }
         ]
     },
     {
         "id": null,
-        "name": "ABC News Live 4 (720p)",
+        "name": "ABC News Live 4 (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://abcnews-streams.akamaized.net/hls/live/2023563/abcnewshudson4/master.m3u8"
+                "link": "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://abcnews-streams.akamaized.net/hls/live/2023563/abcnewshudson4/master.m3u8"
+                "link": "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8"
             }
         ]
     },
     {
         "id": null,
-        "name": "ABC News Live 5 (720p)",
+        "name": "ABC News Live 5 (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://abcnews-streams.akamaized.net/hls/live/2023564/abcnewshudson5/master.m3u8"
+                "link": "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://abcnews-streams.akamaized.net/hls/live/2023564/abcnewshudson5/master.m3u8"
+                "link": "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8"
             }
         ]
     },
@@ -4593,6 +4593,20 @@
     },
     {
         "id": null,
+        "name": "Alba Carolina TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "AlbKanale Music TV HD (1080p)",
         "servers": [
             {
@@ -5937,6 +5951,20 @@
     },
     {
         "id": null,
+        "name": "Amenuveve TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "America Estereo Guayaquil (360p)",
         "servers": [
             {
@@ -6273,20 +6301,6 @@
     },
     {
         "id": null,
-        "name": "AMN TV (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://live.onecloudlive.in/amn/amntv/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://live.onecloudlive.in/amn/amntv/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Amou Yazid TV (576p)",
         "servers": [
             {
@@ -6534,20 +6548,6 @@
             {
                 "name": "URL",
                 "link": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Anandpur Live (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://mumt05.tangotv.in/87NeALx2ANANDPURLIVE/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://mumt05.tangotv.in/87NeALx2ANANDPURLIVE/index.m3u8"
             }
         ]
     },
@@ -8013,11 +8013,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://mumbai-edge.smartplaytv.in/AradanaTV/index.m3u8"
+                "link": "https://yuppnimrestreammum.akamaized.net/181224/smil:aradanatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
             },
             {
                 "name": "URL",
-                "link": "https://mumbai-edge.smartplaytv.in/AradanaTV/index.m3u8"
+                "link": "https://yuppnimrestreammum.akamaized.net/181224/smil:aradanatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
             }
         ]
     },
@@ -8130,6 +8130,20 @@
             {
                 "name": "URL",
                 "link": "https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Ardeal TV",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://kick.n4ri.xyz/ardealtv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://kick.n4ri.xyz/ardealtv/index.m3u8"
             }
         ]
     },
@@ -8891,20 +8905,6 @@
     },
     {
         "id": null,
-        "name": "ART (Greece) (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://rumble.com/live-hls-dvr/78ixwi/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://rumble.com/live-hls-dvr/78ixwi/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "ART (Russia) (576p)",
         "servers": [
             {
@@ -8914,20 +8914,6 @@
             {
                 "name": "URL",
                 "link": "http://89.104.114.24:8080/art/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "ART TV",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://rtmp.win:3696/live/arttvgrlive.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://rtmp.win:3696/live/arttvgrlive.m3u8"
             }
         ]
     },
@@ -9250,20 +9236,6 @@
             {
                 "name": "URL",
                 "link": "https://wahyu1ptv.pages.dev/AshiilTV-HD.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Ashwaveega News 24x7 (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://mars.streambridge.cloud/sls/ashwaveega/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://mars.streambridge.cloud/sls/ashwaveega/playlist.m3u8"
             }
         ]
     },
@@ -9913,20 +9885,6 @@
     },
     {
         "id": null,
-        "name": "ATN Samachar (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://newsliveindia.com:4433/atn/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://newsliveindia.com:4433/atn/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Atomic Academy TV (480p)",
         "servers": [
             {
@@ -9978,34 +9936,6 @@
             {
                 "name": "URL",
                 "link": "https://ncdn.telewebion.ir/atrak/live/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Atreseries (480p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/a3s.mpd"
-            },
-            {
-                "name": "URL",
-                "link": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/a3s.mpd"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Atreseries HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://ignac16.github.io/voxel-tv-streams/a3s.mpd"
-            },
-            {
-                "name": "URL",
-                "link": "https://ignac16.github.io/voxel-tv-streams/a3s.mpd"
             }
         ]
     },

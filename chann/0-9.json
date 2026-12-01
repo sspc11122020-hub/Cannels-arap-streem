@@ -1611,15 +1611,15 @@
     },
     {
         "id": null,
-        "name": "4 Fun TV",
+        "name": "4 Fun TV (288p) [Not 24/7]",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8"
+                "link": "https://stream.4fun.tv:8888/hls/4f.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8"
+                "link": "https://stream.4fun.tv:8888/hls/4f.m3u8"
             }
         ]
     },
@@ -1760,6 +1760,20 @@
             {
                 "name": "URL",
                 "link": "https://4kuhls.persiana.live/hls/stream.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "4TV News (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn.pishow.tv/ott/live/1007/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn.pishow.tv/ott/live/1007/master.m3u8"
             }
         ]
     },

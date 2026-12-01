@@ -113,6 +113,20 @@
     },
     {
         "id": null,
+        "name": "Kaback TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://broadlio.com/hls/tv/kaback-tv.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://broadlio.com/hls/tv/kaback-tv.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Kabaddi 24x7 (720p)",
         "servers": [
             {
@@ -458,6 +472,20 @@
             {
                 "name": "URL",
                 "link": "https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Kanal 0",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://old.rn-tv.com/k0/stream.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://old.rn-tv.com/k0/stream.m3u8"
             }
         ]
     },
@@ -1093,29 +1121,15 @@
     },
     {
         "id": null,
-        "name": "Kasargod Vision (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://live.skystream.in/live/kasaragodvsn/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://live.skystream.in/live/kasaragodvsn/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Kashish News (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://cdn.pishow.tv/ott/live/1471/master.m3u8"
+                "link": "https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://cdn.pishow.tv/ott/live/1471/master.m3u8"
+                "link": "https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8"
             }
         ]
     },
@@ -1247,6 +1261,20 @@
     },
     {
         "id": null,
+        "name": "Kayi TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "KBC News (1080p)",
         "servers": [
             {
@@ -1303,6 +1331,20 @@
     },
     {
         "id": null,
+        "name": "KBS TV (1080p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://kbstv.co.ug/live/abr/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://kbstv.co.ug/live/abr/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "KBSV 23.1 (720p) [Not 24/7]",
         "servers": [
             {
@@ -1354,20 +1396,6 @@
             {
                 "name": "URL",
                 "link": "http://iptv.kchtv.video.makrodigital.com:8081/kchtv/iptv/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "KCL TV (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://kcltv.livebox.co.in/kclhls/live.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://kcltv.livebox.co.in/kclhls/live.m3u8"
             }
         ]
     },

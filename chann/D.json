@@ -99,6 +99,20 @@
     },
     {
         "id": null,
+        "name": "Daabaaru TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://tv.daabaaru.bj/hls/live.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://tv.daabaaru.bj/hls/live.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "DaAi 1 (720p)",
         "servers": [
             {
@@ -1525,6 +1539,20 @@
     },
     {
         "id": null,
+        "name": "DD Manipur (504p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "DD Meghalaya (504p)",
         "servers": [
             {
@@ -1539,15 +1567,29 @@
     },
     {
         "id": null,
+        "name": "DD Nagaland (504p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "DD National (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://163.61.226.31:9981/stream/channelid/1991369999?profile=pass"
+                "link": "https://cdn.pishow.tv/ott/live/11/master.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://163.61.226.31:9981/stream/channelid/1991369999?profile=pass"
+                "link": "https://cdn.pishow.tv/ott/live/11/master.m3u8"
             }
         ]
     },
@@ -1562,20 +1604,6 @@
             {
                 "name": "URL",
                 "link": "https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "DD Punjabi (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://163.61.226.31:9981/stream/channelid/2094424586?profile=pass"
-            },
-            {
-                "name": "URL",
-                "link": "http://163.61.226.31:9981/stream/channelid/2094424586?profile=pass"
             }
         ]
     },
@@ -1646,6 +1674,20 @@
             {
                 "name": "URL",
                 "link": "https://cdn.pishow.tv/ott/live/1737/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "DD Tripura (504p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8"
             }
         ]
     },
@@ -2891,20 +2933,6 @@
     },
     {
         "id": null,
-        "name": "DHE (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://15.204.246.24:8080/DHEHD/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://15.204.246.24:8080/DHEHD/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Dheeran TV (576p)",
         "servers": [
             {
@@ -3054,6 +3082,20 @@
             {
                 "name": "URL",
                 "link": "https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Diema Sport (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn.bulgariatv.workers.dev/diemasport.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn.bulgariatv.workers.dev/diemasport.m3u8"
             }
         ]
     },
@@ -3460,20 +3502,6 @@
             {
                 "name": "URL",
                 "link": "http://stream.mcquack.net/383/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Dion TV (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://rtmp.win:3650/live/diontvlive.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://rtmp.win:3650/live/diontvlive.m3u8"
             }
         ]
     },

@@ -4319,15 +4319,15 @@
     },
     {
         "id": null,
-        "name": "Canal+",
+        "name": "Canal+ (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4177424223ffc540a587de"
+                "link": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de"
             },
             {
                 "name": "URL",
-                "link": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4177424223ffc540a587de"
+                "link": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de"
             }
         ]
     },
@@ -4514,6 +4514,20 @@
             {
                 "name": "URL",
                 "link": "https://tvnow247.top/embed/273/"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Canal+ Golf",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448"
+            },
+            {
+                "name": "URL",
+                "link": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448"
             }
         ]
     },
@@ -7760,20 +7774,6 @@
             {
                 "name": "URL",
                 "link": "http://122.55.252.134:8443/live/bba5b536faeacb9b56a3239f1ee8e3b3/1.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "CCTV Kunnamkulam (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8"
             }
         ]
     },
@@ -13225,6 +13225,20 @@
     },
     {
         "id": null,
+        "name": "CNNj (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun"
+            },
+            {
+                "name": "URL",
+                "link": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "CNT Mas TV (720p) [Not 24/7]",
         "servers": [
             {
@@ -13393,20 +13407,6 @@
     },
     {
         "id": null,
-        "name": "Colors Bangla (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://103.16.24.4:8083/12.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://103.16.24.4:8083/12.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Colors Cineplex (576p)",
         "servers": [
             {
@@ -13416,34 +13416,6 @@
             {
                 "name": "URL",
                 "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Colors Cineplex Bollywood (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass"
-            },
-            {
-                "name": "URL",
-                "link": "http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Colors Cineplex Superhits (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass"
-            },
-            {
-                "name": "URL",
-                "link": "http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass"
             }
         ]
     },
@@ -13500,20 +13472,6 @@
             {
                 "name": "URL",
                 "link": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Colors Rishtey (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://163.61.226.31:9981/stream/channelid/297962113?profile=pass"
-            },
-            {
-                "name": "URL",
-                "link": "http://163.61.226.31:9981/stream/channelid/297962113?profile=pass"
             }
         ]
     },
@@ -15129,7 +15087,21 @@
     },
     {
         "id": null,
-        "name": "Crime + Investigation (720p)",
+        "name": "Crime + Investigation (Romania)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Crime + Investigation (United States) (720p)",
         "servers": [
             {
                 "name": "Main Server",
