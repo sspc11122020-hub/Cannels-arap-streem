@@ -127,15 +127,15 @@
     },
     {
         "id": null,
-        "name": "DaAi 2 (1080p)",
+        "name": "DaAi 2 (720p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8"
+                "link": "https://pulltv2.wanfudaluye.com/live/tv2.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8"
+                "link": "https://pulltv2.wanfudaluye.com/live/tv2.m3u8"
             }
         ]
     },
@@ -2079,20 +2079,6 @@
     },
     {
         "id": null,
-        "name": "De unge modre",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://jmp2.uk/plu-69172a4fcf4a1101befdd894.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://jmp2.uk/plu-69172a4fcf4a1101befdd894.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "DeA Kids",
         "servers": [
             {
@@ -2219,15 +2205,15 @@
     },
     {
         "id": null,
-        "name": "Degrassi (720p)",
+        "name": "Degrassi",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://d3537vnymvfque.cloudfront.net/playlist.m3u8"
+                "link": "https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://d3537vnymvfque.cloudfront.net/playlist.m3u8"
+                "link": "https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8"
             }
         ]
     },
@@ -2405,11 +2391,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://cdn-tiva-stmv1-samcast-com-br.smartbit.co/demaistv6503/demaistv6503/playlist.m3u8"
+                "link": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://cdn-tiva-stmv1-samcast-com-br.smartbit.co/demaistv6503/demaistv6503/playlist.m3u8"
+                "link": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8"
             }
         ]
     },
@@ -2676,20 +2662,6 @@
             {
                 "name": "URL",
                 "link": "http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Det sene show med Christian Fuhlendorff",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://jmp2.uk/plu-660d6bc10cd4630008f4a25a.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://jmp2.uk/plu-660d6bc10cd4630008f4a25a.m3u8"
             }
         ]
     },
@@ -3236,6 +3208,20 @@
             {
                 "name": "URL",
                 "link": "https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Digi 4K (2160p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://92.5.166.217:3000/direct/2467663593"
+            },
+            {
+                "name": "URL",
+                "link": "http://92.5.166.217:3000/direct/2467663593"
             }
         ]
     },
@@ -3813,20 +3799,6 @@
     },
     {
         "id": null,
-        "name": "Discovery Channel (United Kingdom)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://37.49.224.5/stream/11/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://37.49.224.5/stream/11/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Discovery Channel (United States) (1080p) [Geo-blocked]",
         "servers": [
             {
@@ -3925,20 +3897,6 @@
     },
     {
         "id": null,
-        "name": "Discovery History",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://37.49.224.5/stream/12/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://37.49.224.5/stream/12/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Discovery Home & Health Latin America South",
         "servers": [
             {
@@ -4009,20 +3967,6 @@
     },
     {
         "id": null,
-        "name": "Discovery Science Europe UK",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://37.49.224.5/stream/9/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://37.49.224.5/stream/9/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Discovery Science Latin America (720p)",
         "servers": [
             {
@@ -4074,20 +4018,6 @@
             {
                 "name": "URL",
                 "link": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Discovery Turbo (United Kingdom)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://37.49.224.5/stream/13/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://37.49.224.5/stream/13/index.m3u8"
             }
         ]
     },
@@ -4228,34 +4158,6 @@
             {
                 "name": "URL",
                 "link": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Disney Channel (Germany) (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://s6.hopslan.com/disneyX/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://s6.hopslan.com/disneyX/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Disney Channel (Germany) HD",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://109.85.181.77:9981/stream/channelid/652495718?profile=pass"
-            },
-            {
-                "name": "URL",
-                "link": "http://109.85.181.77:9981/stream/channelid/652495718?profile=pass"
             }
         ]
     },
@@ -4555,6 +4457,20 @@
     },
     {
         "id": null,
+        "name": "Disney TV (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://s6.hopslan.com/disneyX/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://s6.hopslan.com/disneyX/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Disney XD",
         "servers": [
             {
@@ -4569,7 +4485,7 @@
     },
     {
         "id": null,
-        "name": "Disney XD (Poland) (576p)",
+        "name": "Disney XD (576p)",
         "servers": [
             {
                 "name": "Main Server",
@@ -4578,20 +4494,6 @@
             {
                 "name": "URL",
                 "link": "http://185.227.34.179:8080/disney-xd/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Disney XD (United States) (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://89.187.179.148:826/1368/gXwiagaXda/1672"
-            },
-            {
-                "name": "URL",
-                "link": "http://89.187.179.148:826/1368/gXwiagaXda/1672"
             }
         ]
     },
@@ -5269,20 +5171,6 @@
     },
     {
         "id": null,
-        "name": "Documentary+ International (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://1d153317c8db4250b3789601274e2402.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-887-DOCUMENTARYINTERNATIONAL-DOCUMENTARYPLUS/mt/documentaryplus/887/hls/master/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://1d153317c8db4250b3789601274e2402.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-887-DOCUMENTARYINTERNATIONAL-DOCUMENTARYPLUS/mt/documentaryplus/887/hls/master/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Docurama (1080p)",
         "servers": [
             {
@@ -5703,6 +5591,20 @@
     },
     {
         "id": null,
+        "name": "Doxa TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream_hd720.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream_hd720.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Doyel TV (1080p)",
         "servers": [
             {
@@ -5931,11 +5833,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://nmk.ioapk.com:5050/4gtv-live017/index.m3u8"
+                "link": "https://cdn12.178.indevs.in/163189/dreamworks"
             },
             {
                 "name": "URL",
-                "link": "http://nmk.ioapk.com:5050/4gtv-live017/index.m3u8"
+                "link": "https://cdn12.178.indevs.in/163189/dreamworks"
             }
         ]
     },
@@ -6309,11 +6211,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://amg00276-amg00276c2-rakuten-uk-3449.playouts.now.amagi.tv/playlist.m3u8"
+                "link": "https://amg00276-amg00276c2-samsung-gb-3485.playouts.now.amagi.tv/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://amg00276-amg00276c2-rakuten-uk-3449.playouts.now.amagi.tv/playlist.m3u8"
+                "link": "https://amg00276-amg00276c2-samsung-gb-3485.playouts.now.amagi.tv/playlist.m3u8"
             }
         ]
     },

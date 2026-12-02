@@ -1275,20 +1275,6 @@
     },
     {
         "id": null,
-        "name": "Filinfo TV (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://d2iqjnqfr8pv3b.cloudfront.net/out/v1/d09d2fc718404cd8bccd3eba2444dd70/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://d2iqjnqfr8pv3b.cloudfront.net/out/v1/d09d2fc718404cd8bccd3eba2444dd70/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Film & Arts (1080p)",
         "servers": [
             {
@@ -1457,15 +1443,15 @@
     },
     {
         "id": null,
-        "name": "FILMBOX+ Hits (576i)",
+        "name": "FILMBOX+ Hits (720p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://92.114.85.87:8008/play/a00a/index.m3u8"
+                "link": "https://cdn.bulgariatv.workers.dev/filmboxplus.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://92.114.85.87:8008/play/a00a/index.m3u8"
+                "link": "https://cdn.bulgariatv.workers.dev/filmboxplus.m3u8"
             }
         ]
     },
@@ -3981,20 +3967,6 @@
     },
     {
         "id": null,
-        "name": "France 24 English HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://nmk.ioapk.com:5050/4gtv-live146/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://nmk.ioapk.com:5050/4gtv-live146/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "France 24 Spanish (1080p)",
         "servers": [
             {
@@ -4198,20 +4170,6 @@
             {
                 "name": "URL",
                 "link": "https://jmp2.uk/plu-62f4f90e39183b000769f12b.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Frasier: Beruhmte Gaste",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://jmp2.uk/plu-6790fa9e1cfc4aa96dfadcef.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://jmp2.uk/plu-6790fa9e1cfc4aa96dfadcef.m3u8"
             }
         ]
     },

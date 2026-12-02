@@ -169,15 +169,15 @@
     },
     {
         "id": null,
-        "name": "A2 CNN",
+        "name": "A2 CNN (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8"
+                "link": "https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8"
+                "link": "https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8"
             }
         ]
     },
@@ -1793,29 +1793,29 @@
     },
     {
         "id": null,
-        "name": "Acasa (1080p)",
+        "name": "Acasa (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0"
+                "link": "http://91.235.165.117:8002/play/a024/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0"
+                "link": "http://91.235.165.117:8002/play/a024/index.m3u8"
             }
         ]
     },
     {
         "id": null,
-        "name": "Acasa Gold (1080p)",
+        "name": "Acasa Gold (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0"
+                "link": "http://91.235.165.117:8002/play/a026/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0"
+                "link": "http://91.235.165.117:8002/play/a026/index.m3u8"
             }
         ]
     },
@@ -3291,20 +3291,6 @@
     },
     {
         "id": null,
-        "name": "Ajwa TV (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://ikitv.sqn.at:8000/play/a00j/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://ikitv.sqn.at:8000/play/a00j/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Ajyal TV (720p)",
         "servers": [
             {
@@ -4565,7 +4551,7 @@
     },
     {
         "id": null,
-        "name": "Alawla TV (720p)",
+        "name": "Alawla TV (1080p)",
         "servers": [
             {
                 "name": "Main Server",
@@ -7043,20 +7029,6 @@
     },
     {
         "id": null,
-        "name": "Animal Planet (United Kingdom)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://37.49.224.5/stream/10/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://37.49.224.5/stream/10/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Animal Planet (United States) (720p)",
         "servers": [
             {
@@ -8751,20 +8723,6 @@
     },
     {
         "id": null,
-        "name": "Arktika 24 (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Arlaadi TV",
         "servers": [
             {
@@ -10291,20 +10249,6 @@
     },
     {
         "id": null,
-        "name": "Auge TV (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/canalaugetv/canalaugetv/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/canalaugetv/canalaugetv/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Augsburg TV (1080p)",
         "servers": [
             {
@@ -10897,34 +10841,6 @@
     },
     {
         "id": null,
-        "name": "AXN (Spain) (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4238619703"
-            },
-            {
-                "name": "URL",
-                "link": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4238619703"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "AXN (Spain) HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://90.170.214.40:9700/stream/avatel/axn/master.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://90.170.214.40:9700/stream/avatel/axn/master.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "AXN Asia Indonesia (720p)",
         "servers": [
             {
@@ -11363,15 +11279,15 @@
     },
     {
         "id": null,
-        "name": "AZA TV HD (1080p)",
+        "name": "AZA TV HD (1280p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://tv.webmedialive.com/azatvhn/live/playlist.m3u8"
+                "link": "https://novacasthd.com/hls/azatvhn/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://tv.webmedialive.com/azatvhn/live/playlist.m3u8"
+                "link": "https://novacasthd.com/hls/azatvhn/index.m3u8"
             }
         ]
     },

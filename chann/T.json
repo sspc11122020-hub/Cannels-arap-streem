@@ -4891,6 +4891,20 @@
     },
     {
         "id": null,
+        "name": "Telpin TV Canal 2 HD (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Telplus (360p) [Not 24/7]",
         "servers": [
             {
@@ -5194,20 +5208,6 @@
             {
                 "name": "URL",
                 "link": "https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Terra Mater WILD English (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8"
             }
         ]
     },
@@ -6925,20 +6925,6 @@
     },
     {
         "id": null,
-        "name": "The Yellow Couch with Jeremy Lynch",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://jmp2.uk/plu-68e8ffee9d1d49e672fe790f.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://jmp2.uk/plu-68e8ffee9d1d49e672fe790f.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "The Young Turks (720p)",
         "servers": [
             {
@@ -7242,20 +7228,6 @@
             {
                 "name": "URL",
                 "link": "https://dipdxjic51jcl.cloudfront.net/out/v1/81f769d780694be488d85811331c8a4f/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Tigo Sports (El Salvador) (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://45.167.2.101:8000/play/a0pp/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://45.167.2.101:8000/play/a0pp/index.m3u8"
             }
         ]
     },
@@ -8035,20 +8007,6 @@
     },
     {
         "id": null,
-        "name": "TN23 (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://d3qt8k30mpy8xx.cloudfront.net/ts:abr.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://d3qt8k30mpy8xx.cloudfront.net/ts:abr.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "TN8 (1080p)",
         "servers": [
             {
@@ -8519,11 +8477,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://37.49.224.5/stream/1/index.m3u8"
+                "link": "https://shoewiki.click/e0lyrkhr-1002"
             },
             {
                 "name": "URL",
-                "link": "http://37.49.224.5/stream/1/index.m3u8"
+                "link": "https://shoewiki.click/e0lyrkhr-1002"
             }
         ]
     },
@@ -8561,11 +8519,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://37.49.224.5/stream/2/index.m3u8"
+                "link": "https://shoewiki.click/it7aytqh-1540"
             },
             {
                 "name": "URL",
-                "link": "http://37.49.224.5/stream/2/index.m3u8"
+                "link": "https://shoewiki.click/it7aytqh-1540"
             }
         ]
     },
@@ -8617,11 +8575,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://37.49.224.5/stream/3/index.m3u8"
+                "link": "https://shoewiki.click/bjarzxf9-1713"
             },
             {
                 "name": "URL",
-                "link": "http://37.49.224.5/stream/3/index.m3u8"
+                "link": "https://shoewiki.click/bjarzxf9-1713"
             }
         ]
     },
@@ -8659,11 +8617,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://37.49.224.5/stream/4/index.m3u8"
+                "link": "https://shoewiki.click/3u2rfhmp-8468"
             },
             {
                 "name": "URL",
-                "link": "http://37.49.224.5/stream/4/index.m3u8"
+                "link": "https://shoewiki.click/3u2rfhmp-8468"
             }
         ]
     },
@@ -8883,15 +8841,15 @@
     },
     {
         "id": null,
-        "name": "TNTV (1080p)",
+        "name": "TNTV (720p) [Not 24/7]",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://tntv-samsung-fr.amagi.tv/playlist.m3u8"
+                "link": "https://bcovlive-a.akamaihd.net/34b9e8a6345d4ee8acb351730d1dbe89/us-west-2/5816339219001/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://tntv-samsung-fr.amagi.tv/playlist.m3u8"
+                "link": "https://bcovlive-a.akamaihd.net/34b9e8a6345d4ee8acb351730d1dbe89/us-west-2/5816339219001/playlist.m3u8"
             }
         ]
     },
@@ -9354,20 +9312,6 @@
             {
                 "name": "URL",
                 "link": "http://38.87.224.20:2220/play/a02b/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Top Movies Polska (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://top-movies-rakuten-tv-pl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6059/master.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://top-movies-rakuten-tv-pl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6059/master.m3u8"
             }
         ]
     },
@@ -9978,34 +9922,6 @@
             {
                 "name": "URL",
                 "link": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Transformers TV (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://jmp2.uk/plu-60fb053712f22a0007ff14d2.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://jmp2.uk/plu-60fb053712f22a0007ff14d2.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Transformers TV CA",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://jmp2.uk/plu-63da36dea995710008727d4d.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://jmp2.uk/plu-63da36dea995710008727d4d.m3u8"
             }
         ]
     },
@@ -10851,15 +10767,15 @@
     },
     {
         "id": null,
-        "name": "TRT Muzik (1080p)",
+        "name": "TRT Muzik (720p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8"
+                "link": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8"
+                "link": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
             }
         ]
     },
@@ -12049,11 +11965,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://46.53.200.153:7777/play/TV-21M/index.m3u8"
+                "link": "http://stream.mcquack.net/152/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://46.53.200.153:7777/play/TV-21M/index.m3u8"
+                "link": "http://stream.mcquack.net/152/index.m3u8"
             }
         ]
     },
@@ -12208,20 +12124,6 @@
             {
                 "name": "URL",
                 "link": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "TV Adorar (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/tvadorar/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/tvadorar/index.m3u8"
             }
         ]
     },
@@ -12908,20 +12810,6 @@
             {
                 "name": "URL",
                 "link": "https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "TV Carioca (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://cdn-tiva-video03-logicahost-com-br.smartbit.co/cariocainternacional1/cariocainternacional1/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://cdn-tiva-video03-logicahost-com-br.smartbit.co/cariocainternacional1/cariocainternacional1/playlist.m3u8"
             }
         ]
     },
@@ -13636,20 +13524,6 @@
             {
                 "name": "URL",
                 "link": "http://186.219.52.187/gazeta/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "TV Gazin (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://cdn-tiva-video09-logicahost-com-br.smartbit.co/tvgazin/tvgazin/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://cdn-tiva-video09-logicahost-com-br.smartbit.co/tvgazin/tvgazin/playlist.m3u8"
             }
         ]
     },
@@ -14537,15 +14411,15 @@
     },
     {
         "id": null,
-        "name": "TV Meio (720p)",
+        "name": "TV Mega Brejo (1080i)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://cdn-tiva-maystreaming-cloudecast-com.smartbit.co/redemeio/index.m3u8"
+                "link": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://cdn-tiva-maystreaming-cloudecast-com.smartbit.co/redemeio/index.m3u8"
+                "link": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
             }
         ]
     },
@@ -14588,20 +14462,6 @@
             {
                 "name": "URL",
                 "link": "https://dash3.antik.sk/live/test_mistral_atktv/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "TV Mon (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://cdn-tiva-video10-logicahost-com-br.smartbit.co/tvmon/tvmon/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://cdn-tiva-video10-logicahost-com-br.smartbit.co/tvmon/tvmon/playlist.m3u8"
             }
         ]
     },

@@ -85,20 +85,6 @@
     },
     {
         "id": null,
-        "name": "E4 (360p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://lb.iptvnetwork.net/ls28/10113/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://lb.iptvnetwork.net/ls28/10113/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "EAC News TV",
         "servers": [
             {
@@ -1723,6 +1709,20 @@
     },
     {
         "id": null,
+        "name": "Emanuel TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live2.teve.pro/live/emanueltv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live2.teve.pro/live/emanueltv/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "EMI TV (576i)",
         "servers": [
             {
@@ -3189,20 +3189,6 @@
     },
     {
         "id": null,
-        "name": "ESPN 2 (United States) HD (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "ESPN 2 FHD AU",
         "servers": [
             {
@@ -3240,6 +3226,20 @@
             {
                 "name": "URL",
                 "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20FHD%20US&code=&user=cdnlivetv&plan=free"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ESPN 2 HD (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
             }
         ]
     },
@@ -3315,7 +3315,7 @@
     },
     {
         "id": null,
-        "name": "ESPN 3 (Brazil) (1080p)",
+        "name": "ESPN 3 (1080p)",
         "servers": [
             {
                 "name": "Main Server",
@@ -3399,7 +3399,7 @@
     },
     {
         "id": null,
-        "name": "ESPN 4 (Brazil) (1080p)",
+        "name": "ESPN 4 (1080p)",
         "servers": [
             {
                 "name": "Main Server",
@@ -5033,11 +5033,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8"
+                "link": "https://iptv.bitred.cl/euronews/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8"
+                "link": "https://iptv.bitred.cl/euronews/index.m3u8"
             }
         ]
     },
@@ -5066,20 +5066,6 @@
             {
                 "name": "URL",
                 "link": "http://31.148.48.15/Europa_Plus_HD/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Europa Plus TV Belarus (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://46.53.200.153:7777/play/EuropaPlus/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://46.53.200.153:7777/play/EuropaPlus/index.m3u8"
             }
         ]
     },
@@ -7108,20 +7094,6 @@
             {
                 "name": "URL3",
                 "link": "https://104game.click/player/3/163"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Extra TV 42 (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://d2n1wzrr0aogf5.cloudfront.net/ts:abr.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://d2n1wzrr0aogf5.cloudfront.net/ts:abr.m3u8"
             }
         ]
     },

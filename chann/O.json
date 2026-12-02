@@ -421,6 +421,20 @@
     },
     {
         "id": null,
+        "name": "Ogun State TV (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Oh Muang Lao TV (720p)",
         "servers": [
             {
@@ -3118,20 +3132,6 @@
             {
                 "name": "URL",
                 "link": "https://d1e354daam8g5r.cloudfront.net/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Outdoor Channel (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://amg00718-outdoorchannela-outdoortv-samsungau-uc7mp.amagi.tv/playlist/amg00718-outdoorchannela-outdoortv-samsungau/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://amg00718-outdoorchannela-outdoortv-samsungau-uc7mp.amagi.tv/playlist/amg00718-outdoorchannela-outdoortv-samsungau/playlist.m3u8"
             }
         ]
     },

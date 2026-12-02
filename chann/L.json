@@ -141,15 +141,15 @@
     },
     {
         "id": null,
-        "name": "La 2 (1080p)",
+        "name": "La 2 (720p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/la2.m3u8"
+                "link": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/la2.m3u8"
+                "link": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8"
             }
         ]
     },
@@ -2301,21 +2301,7 @@
     },
     {
         "id": null,
-        "name": "Lider TV (Brazil) (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://cdn-tiva-video08-logicahost-com-br.smartbit.co/lidertvssp/lidertvssp/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://cdn-tiva-video08-logicahost-com-br.smartbit.co/lidertvssp/lidertvssp/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Lider TV (Peru) (720p)",
+        "name": "Lider TV (720p)",
         "servers": [
             {
                 "name": "Main Server",
@@ -2394,20 +2380,6 @@
             {
                 "name": "URL",
                 "link": "https://tvsen7.aynascope.net/lifetime/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Lifetime Asia (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://nmk.ioapk.com:5050/4gtv-live029/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://nmk.ioapk.com:5050/4gtv-live029/index.m3u8"
             }
         ]
     },
@@ -2932,20 +2904,6 @@
             {
                 "name": "URL",
                 "link": "https://jmp2.uk/plu-5873fc21cad696fb37aa9054.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Live Music Channel HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://46.53.200.153:7777/play/Live_music_channel/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://46.53.200.153:7777/play/Live_music_channel/index.m3u8"
             }
         ]
     },

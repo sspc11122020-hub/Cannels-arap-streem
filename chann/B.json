@@ -183,20 +183,6 @@
     },
     {
         "id": null,
-        "name": "BabyFirst Brazil",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "BabyFirst Spanish (1080p)",
         "servers": [
             {
@@ -533,15 +519,15 @@
     },
     {
         "id": null,
-        "name": "Balchi TV",
+        "name": "Balchi TV (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://rtmpcontrol.com:1936/balchitv/balchitv/playlist.m3u8"
+                "link": "https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://rtmpcontrol.com:1936/balchitv/balchitv/playlist.m3u8"
+                "link": "https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8"
             }
         ]
     },
@@ -603,15 +589,15 @@
     },
     {
         "id": null,
-        "name": "BAM-TV",
+        "name": "BAM-TV (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8"
+                "link": "https://bamlive.tv/hls/bamtv.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8"
+                "link": "https://bamlive.tv/hls/bamtv.m3u8"
             }
         ]
     },
@@ -995,20 +981,6 @@
     },
     {
         "id": null,
-        "name": "Bashkortostan 24 (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Batam TV (480p) [Not 24/7]",
         "servers": [
             {
@@ -1135,15 +1107,15 @@
     },
     {
         "id": null,
-        "name": "Baywatch (1080p)",
+        "name": "Baywatch",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://amg00145-fremantlemedian-baywatch-samsungau-gtsd6.amagi.tv/playlist/amg00145-fremantlemedian-baywatch-samsungau/playlist.m3u8"
+                "link": "https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://amg00145-fremantlemedian-baywatch-samsungau-gtsd6.amagi.tv/playlist/amg00145-fremantlemedian-baywatch-samsungau/playlist.m3u8"
+                "link": "https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8"
             }
         ]
     },
@@ -1354,20 +1326,6 @@
             {
                 "name": "URL",
                 "link": "https://d11r33s5i066xh.cloudfront.net/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "BBC Kids (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8"
             }
         ]
     },
@@ -4001,20 +3959,6 @@
     },
     {
         "id": null,
-        "name": "Bem Melhor (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/bemmelhor/bemmelhor/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/bemmelhor/bemmelhor/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Bendicion Channel (720p)",
         "servers": [
             {
@@ -5545,11 +5489,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8"
+                "link": "https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8"
+                "link": "https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8"
             }
         ]
     },
@@ -5863,20 +5807,6 @@
     },
     {
         "id": null,
-        "name": "BN Channel (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://ikitv.sqn.at:8000/play/a01l/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://ikitv.sqn.at:8000/play/a01l/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "BNB Digital (720p)",
         "servers": [
             {
@@ -6087,15 +6017,15 @@
     },
     {
         "id": null,
-        "name": "Boing (Spain) (1080p)",
+        "name": "Boing (Spain)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://90.170.214.40:9700/stream/avatel/boing/master.m3u8"
+                "link": "http://digisat.ddns.net:4022/udp/239.0.5.177:8208"
             },
             {
                 "name": "URL",
-                "link": "http://90.170.214.40:9700/stream/avatel/boing/master.m3u8"
+                "link": "http://digisat.ddns.net:4022/udp/239.0.5.177:8208"
             }
         ]
     },
@@ -6208,6 +6138,20 @@
             {
                 "name": "URL",
                 "link": "https://jmp2.uk/plu-63c6a27a4faf1c0007b48f7b.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Bolivia Punto TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8"
             }
         ]
     },
@@ -6367,15 +6311,15 @@
     },
     {
         "id": null,
-        "name": "Bonaire.tv (1080p) [Not 24/7]",
+        "name": "Bonaire.tv (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://media.streambrothers.com:1936/8506/8506/playlist.m3u8"
+                "link": "https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://media.streambrothers.com:1936/8506/8506/playlist.m3u8"
+                "link": "https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8"
             }
         ]
     },
@@ -6908,20 +6852,6 @@
             {
                 "name": "URL",
                 "link": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Breinholts",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://jmp2.uk/plu-660d6c0094db140008fe2f74.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://jmp2.uk/plu-660d6c0094db140008fe2f74.m3u8"
             }
         ]
     },
@@ -7823,15 +7753,15 @@
     },
     {
         "id": null,
-        "name": "Buendia TV",
+        "name": "Buendia TV (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://servilive.com:3508/stream/play.m3u8"
+                "link": "https://novacasthd.com/hls/buendiamundo/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://servilive.com:3508/stream/play.m3u8"
+                "link": "https://novacasthd.com/hls/buendiamundo/index.m3u8"
             }
         ]
     },
@@ -7846,20 +7776,6 @@
             {
                 "name": "URL",
                 "link": "https://canal.mediaserver.com.co/live/buenisimatv.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Bug-TV (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://46.53.200.153:7777/play/Bug_TV_HD/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://46.53.200.153:7777/play/Bug_TV_HD/index.m3u8"
             }
         ]
     },

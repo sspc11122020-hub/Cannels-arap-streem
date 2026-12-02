@@ -477,20 +477,6 @@
     },
     {
         "id": null,
-        "name": "Nash Kinopokaz HD (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Nasha Tema (1080p)",
         "servers": [
             {
@@ -4597,34 +4583,6 @@
     },
     {
         "id": null,
-        "name": "Nickelodeon (Spain)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://90.170.214.40:9700/stream/avatel/nickelodeon/master.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://90.170.214.40:9700/stream/avatel/nickelodeon/master.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Nickelodeon (Spain) HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://90.170.214.40:9700/stream/avatel/nickelodeonhd/master.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://90.170.214.40:9700/stream/avatel/nickelodeonhd/master.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Nickelodeon Arabia (1080i)",
         "servers": [
             {
@@ -5255,15 +5213,15 @@
     },
     {
         "id": null,
-        "name": "Nizhniy Novgorod 24 (1080p)",
+        "name": "Nizhniy Novgorod 24 (720p) [Not 24/7]",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8"
+                "link": "https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8"
+                "link": "https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8"
             }
         ]
     },
@@ -5374,6 +5332,20 @@
             {
                 "name": "URL3",
                 "link": "https://104game.click/player/3/143"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "NM Media Channel HD (1080p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live.skystream.in/live/newmedia2924/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live.skystream.in/live/newmedia2924/index.m3u8"
             }
         ]
     },
@@ -6592,20 +6564,6 @@
             {
                 "name": "URL",
                 "link": "https://stmv5.samcast.com.br/nasciparacantartv/nasciparacantartv/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "NPO 1 (360p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://lb.iptvnetwork.net/ls28/10001/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://lb.iptvnetwork.net/ls28/10001/playlist.m3u8"
             }
         ]
     },
