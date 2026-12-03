@@ -1681,6 +1681,20 @@
     },
     {
         "id": null,
+        "name": "GMD TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://srv1964792.hstgr.cloud/tv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://srv1964792.hstgr.cloud/tv/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "GMM 25 (720p)",
         "servers": [
             {
@@ -3414,6 +3428,20 @@
             {
                 "name": "URL",
                 "link": "https://video1.getstreamhosting.com:1936/8056/8056/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Guinee TV1 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://playtv4k.live/live/gtv1/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://playtv4k.live/live/gtv1/index.m3u8"
             }
         ]
     },

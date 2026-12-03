@@ -6561,6 +6561,20 @@
     },
     {
         "id": null,
+        "name": "Cavi TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://broadlio.com/hls/tv/cavi-tv.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://broadlio.com/hls/tv/cavi-tv.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Cay TV (720p)",
         "servers": [
             {
@@ -10756,20 +10770,6 @@
             {
                 "name": "URL",
                 "link": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Cine+ Kids (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://dtv.vol.net.ua/Cine_plus_Kids_HD/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://dtv.vol.net.ua/Cine_plus_Kids_HD/index.m3u8"
             }
         ]
     },
