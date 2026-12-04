@@ -113,6 +113,20 @@
     },
     {
         "id": null,
+        "name": "Zapad 24 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Zapadoslovenska TV",
         "servers": [
             {
@@ -504,20 +518,6 @@
             {
                 "name": "URL",
                 "link": "https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Zee Cinema APAC (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8"
             }
         ]
     },

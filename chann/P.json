@@ -967,6 +967,20 @@
     },
     {
         "id": null,
+        "name": "Patefona TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://tv.patefona.com/tv/live.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://tv.patefona.com/tv/live.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Pati TV (1080p)",
         "servers": [
             {
@@ -10286,6 +10300,20 @@
             {
                 "name": "URL",
                 "link": "https://fox.hostlagarto.com:8081/pronemstv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Pronews TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://pro.free.hr:3887/live/pronewslive.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://pro.free.hr:3887/live/pronewslive.m3u8"
             }
         ]
     },

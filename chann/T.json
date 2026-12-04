@@ -7653,6 +7653,20 @@
     },
     {
         "id": null,
+        "name": "TL+ Santa Ana (720p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Tlaxcala TV (360p) [Not 24/7]",
         "servers": [
             {
@@ -8366,6 +8380,20 @@
             {
                 "name": "URL",
                 "link": "http://181.78.211.244:8005/play/a09g/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TNT Latin America Pacific (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8"
             }
         ]
     },
@@ -12885,6 +12913,20 @@
     },
     {
         "id": null,
+        "name": "TV Chile (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnbarinas.tvzamora.com/tvchile/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnbarinas.tvzamora.com/tvchile/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "TV Cidade",
         "servers": [
             {
@@ -15316,6 +15358,20 @@
             {
                 "name": "URL",
                 "link": "https://movil.ejeserver.com/live/tvrivera.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TV Rodopi (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8"
             }
         ]
     },
@@ -18807,15 +18863,15 @@
     },
     {
         "id": null,
-        "name": "TVMax (720p)",
+        "name": "TVMax (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://bcovlive-a.akamaihd.net/74f665e9ff8447639d4de4b8b458d8ae/us-east-1/6058004209001/playlist_dvr.m3u8"
+                "link": "http://186.33.57.100:8000/play/a27a/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://bcovlive-a.akamaihd.net/74f665e9ff8447639d4de4b8b458d8ae/us-east-1/6058004209001/playlist_dvr.m3u8"
+                "link": "http://186.33.57.100:8000/play/a27a/index.m3u8"
             }
         ]
     },

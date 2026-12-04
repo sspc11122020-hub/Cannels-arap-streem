@@ -2465,15 +2465,15 @@
     },
     {
         "id": null,
-        "name": "FOX",
+        "name": "FOX (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a1t9/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a1t9/index.m3u8"
             }
         ]
     },
@@ -2936,6 +2936,48 @@
             {
                 "name": "URL",
                 "link": "http://181.78.106.127:5000/play/a009/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "FOX Central ElSalvador (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://186.33.57.100:8000/play/a2po/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://186.33.57.100:8000/play/a2po/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "FOX Central Guatemala (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://186.33.57.100:8000/play/a2on/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://186.33.57.100:8000/play/a2on/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "FOX Central Nicaragua (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://186.33.57.100:8000/play/a2r5/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://186.33.57.100:8000/play/a2r5/index.m3u8"
             }
         ]
     },

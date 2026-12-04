@@ -4807,20 +4807,6 @@
     },
     {
         "id": null,
-        "name": "Mezzo (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://s7.merlive.am/Mezzo/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://s7.merlive.am/Mezzo/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Mezzo Live (1080p)",
         "servers": [
             {
@@ -7901,6 +7887,20 @@
     },
     {
         "id": null,
+        "name": "Mpira TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "MQTV (720p) [Not 24/7]",
         "servers": [
             {
@@ -9324,20 +9324,6 @@
             {
                 "name": "URL",
                 "link": "http://31.148.48.15/Mult_HD/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Mult HD (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://s7.merlive.am/Mult/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://s7.merlive.am/Mult/index.m3u8"
             }
         ]
     },

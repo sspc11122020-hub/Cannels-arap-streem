@@ -2765,20 +2765,6 @@
     },
     {
         "id": null,
-        "name": "Detski mir (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://s7.merlive.am/DetskiMir/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://s7.merlive.am/DetskiMir/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Detskiy (576p)",
         "servers": [
             {
@@ -3603,20 +3589,6 @@
     },
     {
         "id": null,
-        "name": "Disco Mix (576i) [Geo-blocked]",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://vs2129.vcdn.biz/781da550c3e711e56f17de33318050f9_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183395021/rsid/39f910cb-e9d4-46a0-b2fb-a12bfc104baf/u_uid/2260062697/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/81.196.174.41*asn/u_srvc/109126/u_did/web_c02d0d195494991ada83b5ae2a2f87d6041c11b1b8f79fc86ae5b7b557894fa0/type.live/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://vs2129.vcdn.biz/781da550c3e711e56f17de33318050f9_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183395021/rsid/39f910cb-e9d4-46a0-b2fb-a12bfc104baf/u_uid/2260062697/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/81.196.174.41*asn/u_srvc/109126/u_did/web_c02d0d195494991ada83b5ae2a2f87d6041c11b1b8f79fc86ae5b7b557894fa0/type.live/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Disco Polo Music (1080p)",
         "servers": [
             {
@@ -3897,6 +3869,20 @@
     },
     {
         "id": null,
+        "name": "Discovery Home & Health Latin America (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnbarinas.tvzamora.com/homehealth/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnbarinas.tvzamora.com/homehealth/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Discovery Home & Health Latin America South",
         "servers": [
             {
@@ -3967,15 +3953,15 @@
     },
     {
         "id": null,
-        "name": "Discovery Science Latin America (720p)",
+        "name": "Discovery Science Latin America (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://45.171.64.30:6060/play/a007/index.m3u8"
+                "link": "https://cdnbarinas.tvzamora.com/dscience/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://45.171.64.30:6060/play/a007/index.m3u8"
+                "link": "https://cdnbarinas.tvzamora.com/dscience/index.m3u8"
             }
         ]
     },

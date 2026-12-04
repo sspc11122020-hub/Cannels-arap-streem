@@ -981,6 +981,20 @@
     },
     {
         "id": null,
+        "name": "Bashkortostan 24 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Batam TV (480p) [Not 24/7]",
         "servers": [
             {
@@ -5177,15 +5191,15 @@
     },
     {
         "id": null,
-        "name": "Binh Thuan TV (1080p) [Geo-blocked]",
+        "name": "Binh Thuan TV (720p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8"
+                "link": "https://dethich.pw/lamdong2/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8"
+                "link": "https://dethich.pw/lamdong2/index.m3u8"
             }
         ]
     },
@@ -7930,6 +7944,20 @@
             {
                 "name": "URL",
                 "link": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2220"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Busuioc TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live.busuioctv.md/hls/busuioctv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live.busuioctv.md/hls/busuioctv/index.m3u8"
             }
         ]
     },

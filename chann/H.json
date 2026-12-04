@@ -29,6 +29,20 @@
     },
     {
         "id": null,
+        "name": "Ha Giang TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Ha Tinh TV (720p)",
         "servers": [
             {
@@ -1018,34 +1032,6 @@
             {
                 "name": "URL",
                 "link": "https://shoewiki.click/uionhys2-461"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "HBO Pop Latin America (1080p) [Geo-blocked]",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://15.204.246.24:8080/HBOPOPHD/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://15.204.246.24:8080/HBOPOPHD/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "HBO Xtreme Latin America",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://181.78.61.202:8000/play/a02a"
-            },
-            {
-                "name": "URL",
-                "link": "http://181.78.61.202:8000/play/a02a"
             }
         ]
     },

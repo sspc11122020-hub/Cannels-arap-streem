@@ -3053,6 +3053,20 @@
     },
     {
         "id": null,
+        "name": "Agro TV Moldova (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live.agrotv.md/hls/agrotv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live.agrotv.md/hls/agrotv/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "AgroBrasil TV (720p) [Not 24/7]",
         "servers": [
             {
@@ -4840,6 +4854,20 @@
             {
                 "name": "URL",
                 "link": "https://srv.panelcast.net/dorian/dorian/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Alfa Dramas (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://av.hellasnet.tv/rst/alf/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://av.hellasnet.tv/rst/alf/index.m3u8"
             }
         ]
     },
@@ -7071,15 +7099,15 @@
     },
     {
         "id": null,
-        "name": "Animal Planet Latin America HD (720p) [Geo-blocked]",
+        "name": "Animal Planet Latin America HD (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8"
+                "link": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8"
+                "link": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8"
             }
         ]
     },
@@ -7374,6 +7402,20 @@
             {
                 "name": "URL",
                 "link": "https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Antena 3 Internacional (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://138.59.177.78:9999/play/a08q/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://138.59.177.78:9999/play/a08q/index.m3u8"
             }
         ]
     },
@@ -8732,6 +8774,20 @@
             {
                 "name": "URL",
                 "link": "https://arkhls.wns.live/hls/stream.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Arktika 24 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8"
             }
         ]
     },
