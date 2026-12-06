@@ -2325,6 +2325,20 @@
     },
     {
         "id": null,
+        "name": "Rahe Nejat TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://hls.rahenejat.live/hls/stream.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://hls.rahenejat.live/hls/stream.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Rai 1 (1080p)",
         "servers": [
             {
@@ -2768,20 +2782,6 @@
             {
                 "name": "URL",
                 "link": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Rajdhani TV SD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
             }
         ]
     },
@@ -4299,15 +4299,15 @@
     },
     {
         "id": null,
-        "name": "RedADvenir TV (360p) [Not 24/7]",
+        "name": "RedADvenir TV (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://streamer1.streamhost.org:1935/salive/GMIredadvenirm/playlist.m3u8"
+                "link": "http://186.33.57.100:8000/play/a2q0/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://streamer1.streamhost.org:1935/salive/GMIredadvenirm/playlist.m3u8"
+                "link": "http://186.33.57.100:8000/play/a2q0/index.m3u8"
             }
         ]
     },
@@ -9282,6 +9282,20 @@
             {
                 "name": "URL",
                 "link": "http://stream.mcquack.net/264/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Ryongnamsan Television (1080i) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live.koryocdn.org/ryongnamsan/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live.koryocdn.org/ryongnamsan/index.m3u8"
             }
         ]
     },

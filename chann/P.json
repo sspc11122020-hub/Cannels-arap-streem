@@ -925,6 +925,20 @@
     },
     {
         "id": null,
+        "name": "Pasiones Latin America HD (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnbarinas.tvzamora.com/pasiones/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnbarinas.tvzamora.com/pasiones/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Passione Lotto (300p)",
         "servers": [
             {
@@ -7981,15 +7995,15 @@
     },
     {
         "id": null,
-        "name": "Polsat (1080p) [Geo-blocked]",
+        "name": "Polsat (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd"
+                "link": "http://46.149.222.219:18002/polsathd"
             },
             {
                 "name": "URL",
-                "link": "https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd"
+                "link": "http://46.149.222.219:18002/polsathd"
             }
         ]
     },

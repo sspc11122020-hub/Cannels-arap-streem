@@ -2187,7 +2187,7 @@
     },
     {
         "id": null,
-        "name": "Canal 4 (720p)",
+        "name": "Canal 4 (Costa Rica) (720p)",
         "servers": [
             {
                 "name": "Main Server",
@@ -2196,6 +2196,20 @@
             {
                 "name": "URL",
                 "link": "http://45.186.106.207:8000/play/a09t/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Canal 4 (Uruguay) (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://186.33.57.100:8000/play/a2s8/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://186.33.57.100:8000/play/a2s8/index.m3u8"
             }
         ]
     },
@@ -4760,20 +4774,6 @@
         ]
     },
     {
-        "id": null,
-        "name": "Canal+ Sport (1080p) [Geo-blocked]",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8"
-            }
-        ]
-    },
-    {
         "id": 1043,
         "name": "Canal+ Sport 2 Czechia",
         "servers": [
@@ -6547,7 +6547,7 @@
     },
     {
         "id": null,
-        "name": "Cay TV (720p)",
+        "name": "Cay TV (1080i) [Geo-blocked]",
         "servers": [
             {
                 "name": "Main Server",
@@ -13682,6 +13682,20 @@
             {
                 "name": "URL",
                 "link": "https://jmp2.uk/plu-61c0989431084d0007eab12d.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Comedy Central (United States) (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8"
             }
         ]
     },

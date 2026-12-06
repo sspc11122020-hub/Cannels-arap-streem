@@ -7729,6 +7729,20 @@
     },
     {
         "id": null,
+        "name": "Sony Channel Andes HD (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnbarinas.tvzamora.com/sony/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnbarinas.tvzamora.com/sony/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Sony Entertainment Television HD (1080p)",
         "servers": [
             {
@@ -7799,15 +7813,15 @@
     },
     {
         "id": null,
-        "name": "Sony Movies Latin America (720p)",
+        "name": "Sony Movies Latin America (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8"
+                "link": "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8"
+                "link": "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8"
             }
         ]
     },
@@ -8079,15 +8093,15 @@
     },
     {
         "id": null,
-        "name": "SOS Kanal Plus (720p)",
+        "name": "SOS Kanal Plus (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8"
+                "link": "https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8"
+                "link": "https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8"
             }
         ]
     },
@@ -10020,6 +10034,20 @@
             {
                 "name": "URL",
                 "link": "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Sports Television (1080p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live.koryocdn.org/sports/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live.koryocdn.org/sports/index.m3u8"
             }
         ]
     },

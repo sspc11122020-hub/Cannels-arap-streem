@@ -1741,6 +1741,20 @@
     },
     {
         "id": null,
+        "name": "Mansudae Television (1080i) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live.koryocdn.org/mansudae/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live.koryocdn.org/mansudae/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Mantavya News (576p)",
         "servers": [
             {
@@ -2716,6 +2730,20 @@
             {
                 "name": "URL",
                 "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20HD%20BR&code=&user=cdnlivetv&plan=free"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Max One",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://92.247.25.42:11175/"
+            },
+            {
+                "name": "URL",
+                "link": "http://92.247.25.42:11175/"
             }
         ]
     },
@@ -4331,6 +4359,20 @@
     },
     {
         "id": null,
+        "name": "Meie TV Mali (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://meietv.eglisemeiemali.org/hls/meie.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://meietv.eglisemeiemali.org/hls/meie.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Mekameleen TV (1080p)",
         "servers": [
             {
@@ -5297,7 +5339,7 @@
     },
     {
         "id": null,
-        "name": "Mindanow Network TV (1080p)",
+        "name": "Mindanow Network (1080p)",
         "servers": [
             {
                 "name": "Main Server",
