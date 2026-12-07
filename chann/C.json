@@ -3181,6 +3181,20 @@
     },
     {
         "id": null,
+        "name": "Canal Coin TV",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://canalcoin.garjim.es/hls/directo.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://canalcoin.garjim.es/hls/directo.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Canal Congreso (1080p)",
         "servers": [
             {
@@ -3372,6 +3386,20 @@
             {
                 "name": "URL",
                 "link": "http://45.177.114.115/CANAL_EDUCACAO/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Canal Extremadura (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8"
             }
         ]
     },
@@ -6066,6 +6094,20 @@
             {
                 "name": "URL",
                 "link": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
             }
         ]
     },
@@ -14093,6 +14135,20 @@
     },
     {
         "id": null,
+        "name": "Conectatel TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://edge.enhdtv.com/conectatel/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://edge.enhdtv.com/conectatel/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "ConecTV Brasil (720p)",
         "servers": [
             {
@@ -15670,6 +15726,20 @@
             {
                 "name": "URL",
                 "link": "http://stream.cammonitorplus.net/1712/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "CTV (India) (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream.ottlive.co.in/ctv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream.ottlive.co.in/ctv/index.m3u8"
             }
         ]
     },

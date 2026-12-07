@@ -7237,11 +7237,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://168.196.127.137:6001/play/a0ay/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a2r7/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://168.196.127.137:6001/play/a0ay/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a2r7/index.m3u8"
             }
         ]
     },
@@ -9480,6 +9480,20 @@
             {
                 "name": "URL",
                 "link": "http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Torrevision",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8"
             }
         ]
     },
@@ -11816,6 +11830,20 @@
             {
                 "name": "URL",
                 "link": "https://livestream.telvue.com/templeuni1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Tuya La Janda Television (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://nimble.tuyapro.es/app/tv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://nimble.tuyapro.es/app/tv/playlist.m3u8"
             }
         ]
     },
@@ -19278,6 +19306,48 @@
             {
                 "name": "URL",
                 "link": "http://45.187.0.19:9090/tvusa/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Tvoye Kino Action",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://194.213.121.1:4321/udp/228.0.3.174:1234"
+            },
+            {
+                "name": "URL",
+                "link": "http://194.213.121.1:4321/udp/228.0.3.174:1234"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Tvoye Kino Hit",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://194.213.121.1:4321/udp/228.0.3.173:1234"
+            },
+            {
+                "name": "URL",
+                "link": "http://194.213.121.1:4321/udp/228.0.3.173:1234"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Tvoye Kino Relax",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://194.213.121.1:4321/udp/228.0.3.175:1234"
+            },
+            {
+                "name": "URL",
+                "link": "http://194.213.121.1:4321/udp/228.0.3.175:1234"
             }
         ]
     },

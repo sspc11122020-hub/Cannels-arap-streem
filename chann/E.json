@@ -1,6 +1,20 @@
 [
     {
         "id": null,
+        "name": "E 24 (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "E! East (1080p)",
         "servers": [
             {
@@ -435,6 +449,20 @@
     },
     {
         "id": null,
+        "name": "Echorouk TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "EchtJetzt TV (720p)",
         "servers": [
             {
@@ -864,6 +892,20 @@
             {
                 "name": "URL",
                 "link": "https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "El Bilad TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8"
             }
         ]
     },
@@ -2040,6 +2082,20 @@
             {
                 "name": "URL",
                 "link": "http://181.78.12.119:16123/play/ch33/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Ennahar TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8"
             }
         ]
     },

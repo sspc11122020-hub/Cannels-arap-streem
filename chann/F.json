@@ -1,15 +1,15 @@
 [
     {
         "id": null,
-        "name": "F1 Channel (1080p) [Geo-blocked]",
+        "name": "F1 Channel",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8"
+                "link": "https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts"
             },
             {
                 "name": "URL",
-                "link": "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8"
+                "link": "https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts"
             }
         ]
     },
@@ -4296,6 +4296,20 @@
             {
                 "name": "URL",
                 "link": "https://na.linear.zype.com/f2f02a72-71d0-45f3-829f-4ae51f721102/86ef0177-697d-41c4-be57-c4d1a2b83cad-hls4/live.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Free Stuff (576p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://31u.duckdns.org/hls/stream.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://31u.duckdns.org/hls/stream.m3u8"
             }
         ]
     },

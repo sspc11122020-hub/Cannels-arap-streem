@@ -575,6 +575,20 @@
     },
     {
         "id": null,
+        "name": "Sal Television",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://nimble.tuyapro.es/saltv/tv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://nimble.tuyapro.es/saltv/tv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Salaam TV (720p)",
         "servers": [
             {
@@ -6347,11 +6361,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/a80q8j3i-2187"
+                "link": "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/a80q8j3i-2187"
+                "link": "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts"
             }
         ]
     },
@@ -13455,29 +13469,351 @@
     },
     {
         "id": null,
-        "name": "Suspilne. Kultura (1080p)",
+        "name": "Suspilne. Cherkasy [Geo-blocked]",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://stream.mcquack.net/435/index.m3u8"
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://stream.mcquack.net/435/index.m3u8"
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8"
             }
         ]
     },
     {
         "id": null,
-        "name": "Suspilne. Kyiv (360p)",
+        "name": "Suspilne. Chernihiv [Geo-blocked]",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://live-nstu.cdn-03.cosmonova.net.ua/mobile-app/main/nstu-kyiv/master.m3u8"
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://live-nstu.cdn-03.cosmonova.net.ua/mobile-app/main/nstu-kyiv/master.m3u8"
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Chernivtsi [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Dnipro [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Ivano-Frankivsk [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Kharkiv [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Kherson [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/uakherson-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/uakherson-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Khmelnytskyi [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Kropyvnytskyi [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Krym [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/uakrim/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/uakrim/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Kultura [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/kultura-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/kultura-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Kyiv [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Lutsk [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspluc-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspluc-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Lviv [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Mykolaiv [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Odesa [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Poltava [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Rivne [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Sport [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Sumy [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Ternopil [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Uzhhorod [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Vinnytsia (1080p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Zaporizhzhya [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Suspilne. Zhytomyr [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8"
             }
         ]
     },
