@@ -2983,20 +2983,6 @@
     },
     {
         "id": null,
-        "name": "Hop! (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/44/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/44/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Hope Channel Africa (1080p)",
         "servers": [
             {
@@ -3790,6 +3776,48 @@
             {
                 "name": "URL",
                 "link": "https://dethich.pw/htvcphim/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "HTVC Plus (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://freem3u.xyz/api/live/play.m3u8?vid=132"
+            },
+            {
+                "name": "URL",
+                "link": "https://freem3u.xyz/api/live/play.m3u8?vid=132"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "HTVC Pure Vietnamese (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://freem3u.xyz/api/live/play.m3u8?vid=13"
+            },
+            {
+                "name": "URL",
+                "link": "https://freem3u.xyz/api/live/play.m3u8?vid=13"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "HTVC Travel and Life (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://freem3u.xyz/api/live/play.m3u8?vid=133"
+            },
+            {
+                "name": "URL",
+                "link": "https://freem3u.xyz/api/live/play.m3u8?vid=133"
             }
         ]
     },

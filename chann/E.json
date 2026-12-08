@@ -925,6 +925,20 @@
     },
     {
         "id": null,
+        "name": "El Canal del Futbol (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://186.33.57.100:8000/play/a2bk/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://186.33.57.100:8000/play/a2bk/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "El Canal Feliz (720p)",
         "servers": [
             {
@@ -5155,6 +5169,20 @@
     },
     {
         "id": null,
+        "name": "Eurosport (Norway)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485"
+            },
+            {
+                "name": "URL",
+                "link": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Eurosport 1 (1080p)",
         "servers": [
             {
@@ -6143,15 +6171,15 @@
     },
     {
         "id": null,
-        "name": "EWTN (United States) Latin America (720p)",
+        "name": "EWTN (United States) Latin America (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8"
+                "link": "http://38.250.174.39:8199/play/a02y/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8"
+                "link": "http://38.250.174.39:8199/play/a02y/index.m3u8"
             }
         ]
     },

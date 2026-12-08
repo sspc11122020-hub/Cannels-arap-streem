@@ -1039,15 +1039,15 @@
     },
     {
         "id": null,
-        "name": "Canal 10 (El Salvador) (720p)",
+        "name": "Canal 10 (El Salvador) (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8"
+                "link": "http://186.33.57.100:8000/play/a1xa/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8"
+                "link": "http://186.33.57.100:8000/play/a1xa/index.m3u8"
             }
         ]
     },
@@ -2313,6 +2313,20 @@
     },
     {
         "id": null,
+        "name": "Canal 4 Tenerife",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Canal 4 Villa Dolores",
         "servers": [
             {
@@ -2588,6 +2602,20 @@
             {
                 "name": "URL",
                 "link": "http://45.5.118.188:8000/play/a02x/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Canal 6 (El Salvador) (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://186.33.57.100:8000/play/a1x9/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://186.33.57.100:8000/play/a1x9/index.m3u8"
             }
         ]
     },
@@ -2957,7 +2985,21 @@
     },
     {
         "id": null,
-        "name": "Canal 9 (1080p)",
+        "name": "Canal 9 (Denmark)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1385797497"
+            },
+            {
+                "name": "URL",
+                "link": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1385797497"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Canal 9 (Switzerland) (1080p)",
         "servers": [
             {
                 "name": "Main Server",
@@ -3769,15 +3811,15 @@
     },
     {
         "id": null,
-        "name": "Canal N (576p)",
+        "name": "Canal N (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://190.108.91.206:9050/play/a0bd/index.m3u8"
+                "link": "http://38.250.174.39:8199/play/a03o/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://190.108.91.206:9050/play/a0bd/index.m3u8"
+                "link": "http://38.250.174.39:8199/play/a03o/index.m3u8"
             }
         ]
     },
@@ -9291,15 +9333,15 @@
     },
     {
         "id": null,
-        "name": "Channel One (Russia) Europa (480p)",
+        "name": "Channel One (Russia) Europa (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8"
+                "link": "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8"
+                "link": "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8"
             }
         ]
     },
@@ -11937,6 +11979,20 @@
     },
     {
         "id": null,
+        "name": "Ciudadano Radio (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://5eaccbab48461.streamlock.net:1936/8222/8222/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://5eaccbab48461.streamlock.net:1936/8222/8222/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Ciudades del Ocio TV (720p)",
         "servers": [
             {
@@ -13323,15 +13379,15 @@
     },
     {
         "id": null,
-        "name": "Colimdo TV (720p)",
+        "name": "Colimdo TV (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8"
+                "link": "https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8"
+                "link": "https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8"
             }
         ]
     },
