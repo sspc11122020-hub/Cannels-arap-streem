@@ -71,15 +71,15 @@
     },
     {
         "id": null,
-        "name": "K2 (1080p)",
+        "name": "K2 (720p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://stream.mcquack.net/324/index.m3u8"
+                "link": "https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://stream.mcquack.net/324/index.m3u8"
+                "link": "https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8"
             }
         ]
     },
@@ -173,11 +173,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://s6.hopslan.com/dokuX/index.m3u8"
+                "link": "https://wer.hopslan.com/dokuX/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://s6.hopslan.com/dokuX/index.m3u8"
+                "link": "https://wer.hopslan.com/dokuX/index.m3u8"
             }
         ]
     },
@@ -435,15 +435,15 @@
     },
     {
         "id": null,
-        "name": "Kan Educational (720p)",
+        "name": "Kan Educational",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://stream.mcquack.net/378/index.m3u8"
+                "link": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://stream.mcquack.net/378/index.m3u8"
+                "link": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8"
             }
         ]
     },
@@ -1037,15 +1037,15 @@
     },
     {
         "id": null,
-        "name": "Kapitan Fantastika (1080p)",
+        "name": "Kapitan Fantastika (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://stream.mcquack.net/144/index.m3u8"
+                "link": "https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://stream.mcquack.net/144/index.m3u8"
+                "link": "https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8"
             }
         ]
     },
@@ -1695,6 +1695,20 @@
     },
     {
         "id": null,
+        "name": "Keshet 12",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Ketchup TV (720p)",
         "servers": [
             {
@@ -2087,20 +2101,6 @@
     },
     {
         "id": null,
-        "name": "Kineko HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://s7.merlive.am/kineko/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://s7.merlive.am/kineko/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "King TV (720p) [Not 24/7]",
         "servers": [
             {
@@ -2129,7 +2129,7 @@
     },
     {
         "id": null,
-        "name": "Kino 1 (Russia) [Not 24/7]",
+        "name": "Kino 1 [Not 24/7]",
         "servers": [
             {
                 "name": "Main Server",
@@ -2217,11 +2217,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://s7.merlive.am/Kinokomedia/index.m3u8"
+                "link": "https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "http://s7.merlive.am/Kinokomedia/index.m3u8"
+                "link": "https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv"
             }
         ]
     },
@@ -2255,20 +2255,6 @@
     },
     {
         "id": null,
-        "name": "Kinomix HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://s7.merlive.am/Kinomix/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://s7.merlive.am/Kinomix/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Kinopokaz (1080p)",
         "servers": [
             {
@@ -2287,11 +2273,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://s7.merlive.am/Kinopremera/index.m3u8"
+                "link": "https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "http://s7.merlive.am/Kinopremera/index.m3u8"
+                "link": "https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv"
             }
         ]
     },
@@ -2315,11 +2301,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://s7.merlive.am/Kinosemya/index.m3u8"
+                "link": "https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "http://s7.merlive.am/Kinosemya/index.m3u8"
+                "link": "https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv"
             }
         ]
     },
@@ -2329,11 +2315,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://s7.merlive.am/Kinoseria/index.m3u8"
+                "link": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "http://s7.merlive.am/Kinoseria/index.m3u8"
+                "link": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv"
             }
         ]
     },
@@ -2367,15 +2353,15 @@
     },
     {
         "id": null,
-        "name": "Kinouzhas (1080p)",
+        "name": "Kinouzhas (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://s7.merlive.am/Kinoujas/index.m3u8"
+                "link": "https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "http://s7.merlive.am/Kinoujas/index.m3u8"
+                "link": "https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv"
             }
         ]
     },
@@ -2633,6 +2619,20 @@
     },
     {
         "id": null,
+        "name": "Knesset Channel",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "KNino (1080p)",
         "servers": [
             {
@@ -2866,20 +2866,6 @@
             {
                 "name": "URL",
                 "link": "http://176.118.197.101/Komediya/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Komediynoe HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/74/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/74/index.m3u8"
             }
         ]
     },
@@ -3239,11 +3225,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://stream.mcquack.net/26/index.m3u8"
+                "link": "https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "http://stream.mcquack.net/26/index.m3u8"
+                "link": "https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv"
             }
         ]
     },
@@ -3295,25 +3281,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://s7.merlive.am/ktoestkto/index.m3u8"
+                "link": "http://31.148.48.15/Kto_est_kto/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://s7.merlive.am/ktoestkto/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "KTOKUDA (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://s7.merlive.am/ktokuda/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://s7.merlive.am/ktokuda/index.m3u8"
+                "link": "http://31.148.48.15/Kto_est_kto/index.m3u8"
             }
         ]
     },
@@ -3519,11 +3491,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://stream.mcquack.net/179/index.m3u8"
+                "link": "https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://stream.mcquack.net/179/index.m3u8"
+                "link": "https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8"
             }
         ]
     },

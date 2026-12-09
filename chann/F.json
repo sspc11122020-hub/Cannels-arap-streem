@@ -491,20 +491,6 @@
     },
     {
         "id": null,
-        "name": "Fashion (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/288/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/288/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Fashion Finds (720p)",
         "servers": [
             {
@@ -519,29 +505,15 @@
     },
     {
         "id": null,
-        "name": "Fashion TV (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/287/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/287/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Fashion&LifeStyle (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://stream.mcquack.net/119/index.m3u8"
+                "link": "http://31.148.48.15/Fashion_One_HD/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://stream.mcquack.net/119/index.m3u8"
+                "link": "http://31.148.48.15/Fashion_One_HD/index.m3u8"
             }
         ]
     },
@@ -626,20 +598,6 @@
             {
                 "name": "URL",
                 "link": "https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Fast Sports 1 (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://s7.merlive.am/Fastsports/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://s7.merlive.am/Fastsports/index.m3u8"
             }
         ]
     },
@@ -1261,6 +1219,20 @@
     },
     {
         "id": null,
+        "name": "FightBox Rossiya",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://194.213.121.1:4321/udp/228.0.0.229:1234"
+            },
+            {
+                "name": "URL",
+                "link": "http://194.213.121.1:4321/udp/228.0.0.229:1234"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "FilAmTV Network (1080p)",
         "servers": [
             {
@@ -1270,6 +1242,20 @@
             {
                 "name": "URL",
                 "link": "https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Filinfo TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8"
             }
         ]
     },
@@ -2077,11 +2063,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://s7.merlive.am/TNTMusic/index.m3u8"
+                "link": "https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://s7.merlive.am/TNTMusic/index.m3u8"
+                "link": "https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8"
             }
         ]
     },
@@ -2133,11 +2119,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/cnomxno0-1987"
+                "link": "https://prodigyliquise.ddns.netcnomxno0-1987"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/cnomxno0-1987"
+                "link": "https://prodigyliquise.ddns.netcnomxno0-1987"
             }
         ]
     },
@@ -2194,20 +2180,6 @@
             {
                 "name": "URL",
                 "link": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Food Network (Russia) (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/298/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/298/index.m3u8"
             }
         ]
     },
@@ -2469,11 +2441,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/bhg7rkug-6924"
+                "link": "https://prodigyliquise.ddns.netbhg7rkug-6924"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/bhg7rkug-6924"
+                "link": "https://prodigyliquise.ddns.netbhg7rkug-6924"
             }
         ]
     },
@@ -2502,20 +2474,6 @@
             {
                 "name": "URL",
                 "link": "http://92.114.85.87:8015/play/a00a/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Fox (Russia) (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/182/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/182/index.m3u8"
             }
         ]
     },
@@ -3015,11 +2973,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/8p0wjr6t-3317"
+                "link": "https://prodigyliquise.ddns.net8p0wjr6t-3317"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/8p0wjr6t-3317"
+                "link": "https://prodigyliquise.ddns.net8p0wjr6t-3317"
             }
         ]
     },
@@ -3085,29 +3043,15 @@
     },
     {
         "id": null,
-        "name": "Fox Life (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/129/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/129/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Fox News",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/mtyz736v-1199"
+                "link": "https://prodigyliquise.ddns.netmtyz736v-1199"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/mtyz736v-1199"
+                "link": "https://prodigyliquise.ddns.netmtyz736v-1199"
             }
         ]
     },
@@ -3271,11 +3215,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/f4ijr4sl-187"
+                "link": "https://prodigyliquise.ddns.netf4ijr4sl-187"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/f4ijr4sl-187"
+                "link": "https://prodigyliquise.ddns.netf4ijr4sl-187"
             }
         ]
     },
@@ -3355,11 +3299,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/p5562bwm-3285"
+                "link": "https://prodigyliquise.ddns.netp5562bwm-3285"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/p5562bwm-3285"
+                "link": "https://prodigyliquise.ddns.netp5562bwm-3285"
             }
         ]
     },
@@ -3495,11 +3439,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/imifneoj-1417"
+                "link": "https://prodigyliquise.ddns.netimifneoj-1417"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/imifneoj-1417"
+                "link": "https://prodigyliquise.ddns.netimifneoj-1417"
             }
         ]
     },
@@ -3537,11 +3481,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/caxq9d5g-1854"
+                "link": "https://prodigyliquise.ddns.netcaxq9d5g-1854"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/caxq9d5g-1854"
+                "link": "https://prodigyliquise.ddns.netcaxq9d5g-1854"
             }
         ]
     },
@@ -3565,11 +3509,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/t1ilns5i-746"
+                "link": "https://prodigyliquise.ddns.nett1ilns5i-746"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/t1ilns5i-746"
+                "link": "https://prodigyliquise.ddns.nett1ilns5i-746"
             }
         ]
     },
@@ -3593,11 +3537,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/m5ys2t2z-7410"
+                "link": "https://prodigyliquise.ddns.netm5ys2t2z-7410"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/m5ys2t2z-7410"
+                "link": "https://prodigyliquise.ddns.netm5ys2t2z-7410"
             }
         ]
     },
@@ -3607,11 +3551,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/p0jkpm12-1140"
+                "link": "https://prodigyliquise.ddns.netp0jkpm12-1140"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/p0jkpm12-1140"
+                "link": "https://prodigyliquise.ddns.netp0jkpm12-1140"
             }
         ]
     },
@@ -3635,11 +3579,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/9hg9rzzh-2937"
+                "link": "https://prodigyliquise.ddns.net9hg9rzzh-2937"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/9hg9rzzh-2937"
+                "link": "https://prodigyliquise.ddns.net9hg9rzzh-2937"
             }
         ]
     },
@@ -3677,11 +3621,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/s1npqmod-9335"
+                "link": "https://prodigyliquise.ddns.nets1npqmod-9335"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/s1npqmod-9335"
+                "link": "https://prodigyliquise.ddns.nets1npqmod-9335"
             }
         ]
     },
@@ -4361,11 +4305,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/cex5ctvv-7743"
+                "link": "https://prodigyliquise.ddns.netcex5ctvv-7743"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/cex5ctvv-7743"
+                "link": "https://prodigyliquise.ddns.netcex5ctvv-7743"
             }
         ]
     },
@@ -4921,11 +4865,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/fn3pa1gb-93"
+                "link": "https://prodigyliquise.ddns.netfn3pa1gb-93"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/fn3pa1gb-93"
+                "link": "https://prodigyliquise.ddns.netfn3pa1gb-93"
             }
         ]
     },
@@ -5005,11 +4949,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/af5nt902-6744"
+                "link": "https://prodigyliquise.ddns.netaf5nt902-6744"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/af5nt902-6744"
+                "link": "https://prodigyliquise.ddns.netaf5nt902-6744"
             }
         ]
     },
@@ -5019,11 +4963,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://shoewiki.click/8lysgd83-4863"
+                "link": "https://prodigyliquise.ddns.net8lysgd83-4863"
             },
             {
                 "name": "URL",
-                "link": "https://shoewiki.click/8lysgd83-4863"
+                "link": "https://prodigyliquise.ddns.net8lysgd83-4863"
             }
         ]
     }

@@ -29,20 +29,6 @@
     },
     {
         "id": null,
-        "name": "V mire zhivotnykh (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/241/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/241/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "V Series",
         "servers": [
             {
@@ -1317,6 +1303,20 @@
     },
     {
         "id": null,
+        "name": "VH010 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://hls.botflix.tv/vh010/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://hls.botflix.tv/vh010/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "VH1 (1080p)",
         "servers": [
             {
@@ -1895,11 +1895,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://stream.mcquack.net/239/index.m3u8"
+                "link": "https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "http://stream.mcquack.net/239/index.m3u8"
+                "link": "https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv"
             }
         ]
     },
@@ -1937,11 +1937,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://stream.mcquack.net/110/index.m3u8"
+                "link": "https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "http://stream.mcquack.net/110/index.m3u8"
+                "link": "https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv"
             }
         ]
     },
@@ -1970,76 +1970,6 @@
             {
                 "name": "URL",
                 "link": "https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "viju+ Comedy HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/201/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/201/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "viju+ Megahit HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/200/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/200/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "viju+ Planet HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/240/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/240/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "viju+ Premiere HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/202/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/202/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "viju+ Serial HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/311/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/311/index.m3u8"
             }
         ]
     },
@@ -2675,20 +2605,6 @@
     },
     {
         "id": null,
-        "name": "Viva Premium (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/43/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/43/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "VIVA Russia (1080p)",
         "servers": [
             {
@@ -2913,62 +2829,6 @@
     },
     {
         "id": null,
-        "name": "VOD 205 (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://91.228.35.249:8001/1:0:1:3F:1964:13E:820000:0:0:0"
-            },
-            {
-                "name": "URL",
-                "link": "http://91.228.35.249:8001/1:0:1:3F:1964:13E:820000:0:0:0"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "VOD 206 (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://91.228.35.249:8001/1:0:1:40:1964:13E:820000:0:0:0"
-            },
-            {
-                "name": "URL",
-                "link": "http://91.228.35.249:8001/1:0:1:40:1964:13E:820000:0:0:0"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "VOD 207 (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://91.228.35.249:8001/1:0:1:41:1964:13E:820000:0:0:0"
-            },
-            {
-                "name": "URL",
-                "link": "http://91.228.35.249:8001/1:0:1:41:1964:13E:820000:0:0:0"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "VOD 208 (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://91.228.35.249:8001/1:0:1:42:1964:13E:820000:0:0:0"
-            },
-            {
-                "name": "URL",
-                "link": "http://91.228.35.249:8001/1:0:1:42:1964:13E:820000:0:0:0"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Voice of Lebanon (1080p)",
         "servers": [
             {
@@ -3095,20 +2955,6 @@
     },
     {
         "id": null,
-        "name": "Voprosy i Otvety (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/76/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/76/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Vos TV (Bolivia) (1080p)",
         "servers": [
             {
@@ -3225,11 +3071,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://s6.hopslan.com/voxupz/index.m3u8"
+                "link": "https://wer.hopslan.com/5/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://s6.hopslan.com/voxupz/index.m3u8"
+                "link": "https://wer.hopslan.com/5/index.m3u8"
             }
         ]
     },

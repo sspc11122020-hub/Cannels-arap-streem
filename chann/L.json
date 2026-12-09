@@ -3889,15 +3889,15 @@
     },
     {
         "id": null,
-        "name": "LRT Plius (1080p)",
+        "name": "LRT Plius (1080p) [Geo-blocked]",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://stream.mcquack.net/353/index.m3u8"
+                "link": "https://stream-live.lrt.lt/plius/master.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://stream.mcquack.net/353/index.m3u8"
+                "link": "https://stream-live.lrt.lt/plius/master.m3u8"
             }
         ]
     },
@@ -3912,6 +3912,20 @@
             {
                 "name": "URL",
                 "link": "https://stream-live.lrt.lt/radijas/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "LRT TV (1080p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream-syncwords.lrt.lt/out/v1/channel-group-lrt-portal-prod-01/channel-lrt-portal-prod-01/endpoint-lrt-portal-prod-01/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream-syncwords.lrt.lt/out/v1/channel-group-lrt-portal-prod-01/channel-lrt-portal-prod-01/endpoint-lrt-portal-prod-01/index.m3u8"
             }
         ]
     },
@@ -3954,6 +3968,20 @@
             {
                 "name": "URL",
                 "link": "https://5e85d90130e77.streamlock.net/6022/6022/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "LTV1 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv1_pasaule/live.livx/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv1_pasaule/live.livx/playlist.m3u8"
             }
         ]
     },

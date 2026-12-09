@@ -603,7 +603,7 @@
     },
     {
         "id": null,
-        "name": "ICTV (Kenya) (480p) [Not 24/7]",
+        "name": "ICTV (480p) [Not 24/7]",
         "servers": [
             {
                 "name": "Main Server",
@@ -808,6 +808,20 @@
             {
                 "name": "URL",
                 "link": "https://f-tx-edge-87.christianworldmedia.com/313watkins/mp4:313watkins/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "iHypnosis TV (360p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://tv.ihypnosis.org.uk/live/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://tv.ihypnosis.org.uk/live/index.m3u8"
             }
         ]
     },
@@ -2143,20 +2157,6 @@
     },
     {
         "id": null,
-        "name": "Investigation Discovery (Russia) (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/205/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/205/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Investigation Discovery (Sweden)",
         "servers": [
             {
@@ -2903,11 +2903,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://s7.merlive.am/History2/index.m3u8"
+                "link": "https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "http://s7.merlive.am/History2/index.m3u8"
+                "link": "https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv"
             }
         ]
     },

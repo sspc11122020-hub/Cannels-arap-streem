@@ -57,20 +57,6 @@
     },
     {
         "id": null,
-        "name": "Yam Tichoni (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://stream.mcquack.net/46/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://stream.mcquack.net/46/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Yanbian Cinese Comprehensive Channel [Not 24/7]",
         "servers": [
             {
@@ -393,20 +379,6 @@
     },
     {
         "id": null,
-        "name": "You TV",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://freem3u.xyz/api/live/play.m3u8?vid=31"
-            },
-            {
-                "name": "URL",
-                "link": "https://freem3u.xyz/api/live/play.m3u8?vid=31"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "YouDotGov (1080p)",
         "servers": [
             {
@@ -486,6 +458,20 @@
             {
                 "name": "URL",
                 "link": "https://2-fss-2.streamhoster.com/pl_138/amlst:201950-1309230/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "YouTV",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://freem3u.xyz/api/live/play.m3u8?vid=31"
+            },
+            {
+                "name": "URL",
+                "link": "https://freem3u.xyz/api/live/play.m3u8?vid=31"
             }
         ]
     },
@@ -719,11 +705,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://s7.merlive.am/uvelirochka/index.m3u8"
+                "link": "https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://s7.merlive.am/uvelirochka/index.m3u8"
+                "link": "https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8"
             }
         ]
     }
