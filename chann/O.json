@@ -57,48 +57,6 @@
     },
     {
         "id": null,
-        "name": "O'zbekiston (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "O'zbekiston 24 (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "O'zbekiston Tarixi (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "o2tv (720p)",
         "servers": [
             {
@@ -435,20 +393,6 @@
     },
     {
         "id": null,
-        "name": "Ohotnik i rybolov (576i)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Oireachtas TV (720p)",
         "servers": [
             {
@@ -771,15 +715,15 @@
     },
     {
         "id": null,
-        "name": "Okhota i rybalka (1080p)",
+        "name": "Okhota i rybalka (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8"
+                "link": "http://185.121.1.163:8083/OhotaRybalka/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8"
+                "link": "http://185.121.1.163:8083/OhotaRybalka/index.m3u8"
             }
         ]
     },
@@ -1676,20 +1620,6 @@
             {
                 "name": "URL",
                 "link": "https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Onda 15 TV (224p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://cloudvideo.servers10.com:8081/8034/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://cloudvideo.servers10.com:8081/8034/index.m3u8"
             }
         ]
     },
@@ -2745,15 +2675,15 @@
     },
     {
         "id": null,
-        "name": "Oromar TV (1080p)",
+        "name": "Oromar TV (720p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://45.224.97.181:9999/Oromar/index.m3u8"
+                "link": "https://stream.oromar.tv/hls/oromartv_hi/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://45.224.97.181:9999/Oromar/index.m3u8"
+                "link": "https://stream.oromar.tv/hls/oromartv_hi/index.m3u8"
             }
         ]
     },

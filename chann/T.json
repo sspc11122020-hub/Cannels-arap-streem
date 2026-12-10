@@ -127,15 +127,15 @@
     },
     {
         "id": null,
-        "name": "T24 (1080p)",
+        "name": "T24 (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1037/tracks-v1a1/mono.m3u8"
+                "link": "http://178.134.1.158:8081/t24/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1037/tracks-v1a1/mono.m3u8"
+                "link": "http://178.134.1.158:8081/t24/index.m3u8"
             }
         ]
     },
@@ -729,20 +729,6 @@
     },
     {
         "id": null,
-        "name": "Taraqqiyot TV (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Tarima TV (720p)",
         "servers": [
             {
@@ -1125,11 +1111,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.net2rqv6c3g-406"
+                "link": "https://prodigyliquise.ddns.net/2rqv6c3g-406"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.net2rqv6c3g-406"
+                "link": "https://prodigyliquise.ddns.net/2rqv6c3g-406"
             }
         ]
     },
@@ -1195,11 +1181,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://45.224.97.181:9999/TC/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a2bd/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://45.224.97.181:9999/TC/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a2bd/index.m3u8"
             }
         ]
     },
@@ -1587,11 +1573,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netum03zyi2-53"
+                "link": "https://prodigyliquise.ddns.net/um03zyi2-53"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netum03zyi2-53"
+                "link": "https://prodigyliquise.ddns.net/um03zyi2-53"
             }
         ]
     },
@@ -2315,11 +2301,25 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://45.171.108.253:8888/TELEAMAZONAS/index.m3u8"
+                "link": "http://45.224.97.181:9999/Teleamazonas/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://45.171.108.253:8888/TELEAMAZONAS/index.m3u8"
+                "link": "http://45.224.97.181:9999/Teleamazonas/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TeleAndes (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://eu1.servers10.com:8081/teleandes/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://eu1.servers10.com:8081/teleandes/index.m3u8"
             }
         ]
     },
@@ -2437,6 +2437,20 @@
     },
     {
         "id": null,
+        "name": "Telebolivar (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "TeleBrunca (720p) [Not 24/7]",
         "servers": [
             {
@@ -2460,20 +2474,6 @@
             {
                 "name": "URL",
                 "link": "http://138.121.15.230:9002/TELECAFE/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Telecafe (Russia) (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8"
             }
         ]
     },
@@ -2689,21 +2689,7 @@
     },
     {
         "id": null,
-        "name": "Telecosta (Ecuador)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://telecosta.botlife.app/memfs/6ba9dc9a-aff4-4e4e-9466-a9f0c714b60b.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://telecosta.botlife.app/memfs/6ba9dc9a-aff4-4e4e-9466-a9f0c714b60b.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Telecosta (Guatemala) (720p)",
+        "name": "Telecosta (720p)",
         "servers": [
             {
                 "name": "Main Server",
@@ -3911,6 +3897,20 @@
     },
     {
         "id": null,
+        "name": "Telepetroleo (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://edge.teveo.net/live/AeABzztR4HGO7DDwh76zg0m4PVY0CpPGiRVg5Ni5F0D18guUzoddtPfttbSg2rP9G1MvpIHXAS_RP8FjlMZNiD6tVF5bcTHDS9mhxpanRfPaY1ufAQ/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://edge.teveo.net/live/AeABzztR4HGO7DDwh76zg0m4PVY0CpPGiRVg5Ni5F0D18guUzoddtPfttbSg2rP9G1MvpIHXAS_RP8FjlMZNiD6tVF5bcTHDS9mhxpanRfPaY1ufAQ/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Teleplay Sureste (720p)",
         "servers": [
             {
@@ -4172,6 +4172,20 @@
             {
                 "name": "URL",
                 "link": "https://5e73cf528f404.streamlock.net/TeleEstense/livestream/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TeleSucre (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://edge.teveo.net/live/AeABJJCCSJdweS6WIv5LUdM6sCAS7nLlpTST7azpzMLb66Hsq5maaw3AS2YqCH5ZRo2HqwahpZVchLRAMrR0bXAglC7EMhLOz0EEvsa0j3-MUXbwKQ/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://edge.teveo.net/live/AeABJJCCSJdweS6WIv5LUdM6sCAS7nLlpTST7azpzMLb66Hsq5maaw3AS2YqCH5ZRo2HqwahpZVchLRAMrR0bXAglC7EMhLOz0EEvsa0j3-MUXbwKQ/playlist.m3u8"
             }
         ]
     },
@@ -5049,11 +5063,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.net80nrh660-13"
+                "link": "https://prodigyliquise.ddns.net/80nrh660-13"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.net80nrh660-13"
+                "link": "https://prodigyliquise.ddns.net/80nrh660-13"
             }
         ]
     },
@@ -5898,20 +5912,6 @@
             {
                 "name": "URL",
                 "link": "https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "The CW KWCH-DT (1080p) [Geo-blocked]",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://amg00312-amg00312c39-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c39-amgplt0022/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://amg00312-amg00312c39-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c39-amgplt0022/playlist.m3u8"
             }
         ]
     },
@@ -6817,11 +6817,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netizgv9di1-4429"
+                "link": "https://prodigyliquise.ddns.net/izgv9di1-4429"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netizgv9di1-4429"
+                "link": "https://prodigyliquise.ddns.net/izgv9di1-4429"
             }
         ]
     },
@@ -7382,20 +7382,6 @@
             {
                 "name": "URL",
                 "link": "https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Tipik (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://41.205.93.154/TIPIK/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://41.205.93.154/TIPIK/index.m3u8"
             }
         ]
     },
@@ -8109,11 +8095,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.net2szx41ik-7079"
+                "link": "https://prodigyliquise.ddns.net/2szx41ik-7079"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.net2szx41ik-7079"
+                "link": "https://prodigyliquise.ddns.net/2szx41ik-7079"
             }
         ]
     },
@@ -8435,11 +8421,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.nete0lyrkhr-1002"
+                "link": "https://prodigyliquise.ddns.net/e0lyrkhr-1002"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.nete0lyrkhr-1002"
+                "link": "https://prodigyliquise.ddns.net/e0lyrkhr-1002"
             }
         ]
     },
@@ -8477,11 +8463,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netit7aytqh-1540"
+                "link": "https://prodigyliquise.ddns.net/it7aytqh-1540"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netit7aytqh-1540"
+                "link": "https://prodigyliquise.ddns.net/it7aytqh-1540"
             }
         ]
     },
@@ -8533,11 +8519,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netbjarzxf9-1713"
+                "link": "https://prodigyliquise.ddns.net/bjarzxf9-1713"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netbjarzxf9-1713"
+                "link": "https://prodigyliquise.ddns.net/bjarzxf9-1713"
             }
         ]
     },
@@ -8575,11 +8561,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.net3u2rfhmp-8468"
+                "link": "https://prodigyliquise.ddns.net/3u2rfhmp-8468"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.net3u2rfhmp-8468"
+                "link": "https://prodigyliquise.ddns.net/3u2rfhmp-8468"
             }
         ]
     },
@@ -8799,15 +8785,15 @@
     },
     {
         "id": null,
-        "name": "TNV-Planet (1080p)",
+        "name": "TNV-Planet (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1062/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/tnv/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1062/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/tnv/mono.m3u8?token=onlinetv"
             }
         ]
     },
@@ -9415,20 +9401,6 @@
     },
     {
         "id": null,
-        "name": "Toshkent (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Total Bhakti (1080p)",
         "servers": [
             {
@@ -9717,6 +9689,20 @@
     },
     {
         "id": null,
+        "name": "Trabzon Buyuksehir Belediyesi TV",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Trace Brazuca HD (1080p)",
         "servers": [
             {
@@ -9740,20 +9726,6 @@
             {
                 "name": "URL",
                 "link": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Trace Sport Stars Russia (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8"
             }
         ]
     },
@@ -10897,11 +10869,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netqpwihhq2-6590"
+                "link": "https://prodigyliquise.ddns.net/qpwihhq2-6590"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netqpwihhq2-6590"
+                "link": "https://prodigyliquise.ddns.net/qpwihhq2-6590"
             }
         ]
     },
@@ -11093,11 +11065,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netieodbgj5-4982"
+                "link": "https://prodigyliquise.ddns.net/ieodbgj5-4982"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netieodbgj5-4982"
+                "link": "https://prodigyliquise.ddns.net/ieodbgj5-4982"
             }
         ]
     },
@@ -11107,11 +11079,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netn8b6znpc-4841"
+                "link": "https://prodigyliquise.ddns.net/n8b6znpc-4841"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netn8b6znpc-4841"
+                "link": "https://prodigyliquise.ddns.net/n8b6znpc-4841"
             }
         ]
     },
@@ -11135,11 +11107,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netnk28fbsy-5863"
+                "link": "https://prodigyliquise.ddns.net/nk28fbsy-5863"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netnk28fbsy-5863"
+                "link": "https://prodigyliquise.ddns.net/nk28fbsy-5863"
             }
         ]
     },
@@ -11163,11 +11135,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netoyndbpro-9756"
+                "link": "https://prodigyliquise.ddns.net/oyndbpro-9756"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netoyndbpro-9756"
+                "link": "https://prodigyliquise.ddns.net/oyndbpro-9756"
             }
         ]
     },
@@ -11191,11 +11163,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.net3gfmmljg-8556"
+                "link": "https://prodigyliquise.ddns.net/3gfmmljg-8556"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.net3gfmmljg-8556"
+                "link": "https://prodigyliquise.ddns.net/3gfmmljg-8556"
             }
         ]
     },
@@ -11331,11 +11303,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netq2u5urq3-3910"
+                "link": "https://prodigyliquise.ddns.net/q2u5urq3-3910"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netq2u5urq3-3910"
+                "link": "https://prodigyliquise.ddns.net/q2u5urq3-3910"
             }
         ]
     },
@@ -12787,20 +12759,6 @@
     },
     {
         "id": null,
-        "name": "TV Centr International (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1281/tracks-v1a1/mono.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1281/tracks-v1a1/mono.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "TV Central (540p)",
         "servers": [
             {
@@ -12880,20 +12838,6 @@
             {
                 "name": "URL",
                 "link": "https://video01.kshost.com.br:4443/inside2133/inside2133/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "TV Cisne (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://video2.lhdserver.es/tvcisne/live.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://video2.lhdserver.es/tvcisne/live.m3u8"
             }
         ]
     },
@@ -13529,20 +13473,6 @@
     },
     {
         "id": null,
-        "name": "TV Girona (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://ventdelnord.tv:8080/girona/directe.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://ventdelnord.tv:8080/girona/directe.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "TV Globo Brasilia (1080p)",
         "servers": [
             {
@@ -13636,20 +13566,6 @@
             {
                 "name": "URL",
                 "link": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "TV Hellin (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://5940924978228.streamlock.net/directohellin/directohellin/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://5940924978228.streamlock.net/directohellin/directohellin/playlist.m3u8"
             }
         ]
     },
@@ -17873,11 +17789,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://45.224.97.181:9999/TVC/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a19k/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://45.224.97.181:9999/TVC/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a19k/index.m3u8"
             }
         ]
     },
@@ -18354,6 +18270,20 @@
             {
                 "name": "URL",
                 "link": "http://rtmp.ott.mx1.com/tvge1/tvge1/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TVGE Internacional (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8"
             }
         ]
     },
@@ -18900,6 +18830,20 @@
             {
                 "name": "URL",
                 "link": "http://91.226.96.110:5555/tvnfabula/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TVN Global",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8"
             }
         ]
     },
@@ -19493,6 +19437,20 @@
     },
     {
         "id": null,
+        "name": "TVR 1 HD (1080i)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "TVR 2 (1440p)",
         "servers": [
             {
@@ -19507,6 +19465,20 @@
     },
     {
         "id": null,
+        "name": "TVR 2 HD (1080i)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "TVR 3 (1440p)",
         "servers": [
             {
@@ -19516,6 +19488,20 @@
             {
                 "name": "URL",
                 "link": "https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "TVR 3 HD (1080i)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8"
             }
         ]
     },
@@ -21121,11 +21107,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netgq4ysifk-1154"
+                "link": "https://prodigyliquise.ddns.net/gq4ysifk-1154"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netgq4ysifk-1154"
+                "link": "https://prodigyliquise.ddns.net/gq4ysifk-1154"
             }
         ]
     },

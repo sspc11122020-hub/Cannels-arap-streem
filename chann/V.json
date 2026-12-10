@@ -15,15 +15,15 @@
     },
     {
         "id": null,
-        "name": "V gostyakh u skazki (1080p)",
+        "name": "V gostyakh u skazki (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv"
             }
         ]
     },
@@ -981,15 +981,15 @@
     },
     {
         "id": null,
-        "name": "Ventdelnord TV (404p)",
+        "name": "Ventdelnord TV (480p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://ventdelnord.tv:8080/hls/directe.m3u8"
+                "link": "https://ventdelnord.tv:8080/hls/directe.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://ventdelnord.tv:8080/hls/directe.m3u8"
+                "link": "https://ventdelnord.tv:8080/hls/directe.m3u8"
             }
         ]
     },
@@ -1018,6 +1018,20 @@
             {
                 "name": "URL",
                 "link": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Veo Television",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://movil.ejeserver.com/live/veotv.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://movil.ejeserver.com/live/veotv.m3u8"
             }
         ]
     },
@@ -1583,20 +1597,6 @@
     },
     {
         "id": null,
-        "name": "Viasat Explore (Romania)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vexplr/usergenrnd7ke5lgt.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vexplr/usergenrnd7ke5lgt.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Viasat Explore (Ukraine) (576p)",
         "servers": [
             {
@@ -1639,20 +1639,6 @@
     },
     {
         "id": null,
-        "name": "Viasat History (Romania) (576i)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vhis/usergenrnd4v6g8eigt.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vhis/usergenrnd4v6g8eigt.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Viasat Kino (Romania) (576i)",
         "servers": [
             {
@@ -1690,20 +1676,6 @@
             {
                 "name": "URL",
                 "link": "http://193.33.39.108:9000/play/a05r"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Viasat Nature (Romania) (576i)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vnature/usergenrnd2g9eqk.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vnature/usergenrnd2g9eqk.m3u8"
             }
         ]
     },
@@ -1919,15 +1891,15 @@
     },
     {
         "id": null,
-        "name": "viju Nature (1080p)",
+        "name": "viju Nature (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv"
             }
         ]
     },
@@ -1947,43 +1919,43 @@
     },
     {
         "id": null,
-        "name": "viju TV1000 action (1080p)",
+        "name": "viju TV1000 action (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv"
             }
         ]
     },
     {
         "id": null,
-        "name": "viju TV1000 russkoe (1080p)",
+        "name": "viju TV1000 russkoe (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv"
             }
         ]
     },
     {
         "id": null,
-        "name": "viju+ Sport (1080p)",
+        "name": "viju+ Sport (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8"
+                "link": "http://31.148.5.241/Viasat_Sport/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8"
+                "link": "http://31.148.5.241/Viasat_Sport/index.m3u8"
             }
         ]
     },
@@ -2530,20 +2502,6 @@
             {
                 "name": "URL",
                 "link": "https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "VitoTVO (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://iptv.vitotvo.video.makrodigital.com:8081/vitotvo/iptv/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://iptv.vitotvo.video.makrodigital.com:8081/vitotvo/iptv/playlist.m3u8"
             }
         ]
     },
@@ -3104,34 +3062,6 @@
             {
                 "name": "URL",
                 "link": "http://media1.skifnet.by/voentv/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Voyo Events [Not 24/7]",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://89.45.22.101:8011/play/a001/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://89.45.22.101:8011/play/a001/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Voyo Sport 1 (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://89.45.22.101:8011/play/1/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://89.45.22.101:8011/play/1/index.m3u8"
             }
         ]
     },

@@ -491,15 +491,15 @@
     },
     {
         "id": null,
-        "name": "Nashe Novoe Kino (1080p)",
+        "name": "Nashe Novoe Kino (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8"
+                "link": "http://185.121.1.163:8083/NasheNovoeKino/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8"
+                "link": "http://185.121.1.163:8083/NasheNovoeKino/index.m3u8"
             }
         ]
     },
@@ -766,6 +766,20 @@
             {
                 "name": "URL",
                 "link": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "National Geographic (Romania) HD (1080i)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://92.83.151.161:8808/play/a042/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://92.83.151.161:8808/play/a042/index.m3u8"
             }
         ]
     },
@@ -1167,25 +1181,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8"
+                "link": "http://185.121.1.163:8083/Navo/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Navoiy MTRK (576i)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8"
+                "link": "http://185.121.1.163:8083/Navo/index.m3u8"
             }
         ]
     },
@@ -1237,11 +1237,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.net8tl2ksef-2775"
+                "link": "https://prodigyliquise.ddns.net/8tl2ksef-2775"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.net8tl2ksef-2775"
+                "link": "https://prodigyliquise.ddns.net/8tl2ksef-2775"
             }
         ]
     },
@@ -1293,11 +1293,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netbdl7my34-1862"
+                "link": "https://prodigyliquise.ddns.net/bdl7my34-1862"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netbdl7my34-1862"
+                "link": "https://prodigyliquise.ddns.net/bdl7my34-1862"
             }
         ]
     },
@@ -1489,11 +1489,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netsoipf80d-8441"
+                "link": "https://prodigyliquise.ddns.net/soipf80d-8441"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netsoipf80d-8441"
+                "link": "https://prodigyliquise.ddns.net/soipf80d-8441"
             }
         ]
     },
@@ -1503,11 +1503,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netrw4ni5vo-5348"
+                "link": "https://prodigyliquise.ddns.net/rw4ni5vo-5348"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netrw4ni5vo-5348"
+                "link": "https://prodigyliquise.ddns.net/rw4ni5vo-5348"
             }
         ]
     },
@@ -1531,11 +1531,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.net03uxmg2p-8674"
+                "link": "https://prodigyliquise.ddns.net/03uxmg2p-8674"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.net03uxmg2p-8674"
+                "link": "https://prodigyliquise.ddns.net/03uxmg2p-8674"
             }
         ]
     },
@@ -3887,11 +3887,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.neta40czx8e-4022"
+                "link": "https://prodigyliquise.ddns.net/a40czx8e-4022"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.neta40czx8e-4022"
+                "link": "https://prodigyliquise.ddns.net/a40czx8e-4022"
             }
         ]
     },
@@ -4065,15 +4065,15 @@
     },
     {
         "id": null,
-        "name": "NHL AntenaPlay (576p) [Not 24/7]",
+        "name": "NHL AntenaPlay (576i) [Not 24/7]",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8"
+                "link": "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8"
+                "link": "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8"
             }
         ]
     },
@@ -4083,11 +4083,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netkelcwql2-1938"
+                "link": "https://prodigyliquise.ddns.net/kelcwql2-1938"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netkelcwql2-1938"
+                "link": "https://prodigyliquise.ddns.net/kelcwql2-1938"
             }
         ]
     },
@@ -4167,11 +4167,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netmkq4q2a4-9321"
+                "link": "https://prodigyliquise.ddns.net/mkq4q2a4-9321"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netmkq4q2a4-9321"
+                "link": "https://prodigyliquise.ddns.net/mkq4q2a4-9321"
             }
         ]
     },
@@ -4228,20 +4228,6 @@
             {
                 "name": "URL",
                 "link": "http://91.235.165.117:8001/play/a038/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Nick Jr. (Russia) (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1501/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1501/playlist.m3u8"
             }
         ]
     },
@@ -4377,11 +4363,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.net81giyo7o-5495"
+                "link": "https://prodigyliquise.ddns.net/81giyo7o-5495"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.net81giyo7o-5495"
+                "link": "https://prodigyliquise.ddns.net/81giyo7o-5495"
             }
         ]
     },
@@ -4564,20 +4550,6 @@
             {
                 "name": "URL",
                 "link": "http://103.165.207.108:8000/play/a00v/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Nickelodeon CIS (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1500/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1500/playlist.m3u8"
             }
         ]
     },
@@ -4811,11 +4783,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netyrqvb007-1124"
+                "link": "https://prodigyliquise.ddns.net/yrqvb007-1124"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netyrqvb007-1124"
+                "link": "https://prodigyliquise.ddns.net/yrqvb007-1124"
             }
         ]
     },
@@ -4914,20 +4886,6 @@
             {
                 "name": "URL",
                 "link": "http://5.175.174.49:1234/stream/maxtvhr/nicktoonshr-1/master.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Nicktoons CIS (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1502/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1502/playlist.m3u8"
             }
         ]
     },
@@ -5575,6 +5533,20 @@
     },
     {
         "id": null,
+        "name": "Nortvision (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://server.asilivehd.com/live/nortvisi.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://server.asilivehd.com/live/nortvisi.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Nos Pais (720p) [Not 24/7]",
         "servers": [
             {
@@ -5878,34 +5850,6 @@
             {
                 "name": "URL",
                 "link": "https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Nova (Spain) (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/nova.mpd"
-            },
-            {
-                "name": "URL",
-                "link": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/nova.mpd"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Nova (Spain) HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://ignac16.github.io/voxel-tv-streams/nova.mpd"
-            },
-            {
-                "name": "URL",
-                "link": "https://ignac16.github.io/voxel-tv-streams/nova.mpd"
             }
         ]
     },
@@ -7129,15 +7073,15 @@
     },
     {
         "id": null,
-        "name": "NTV (Russia) (1080p)",
+        "name": "NTV (Russia) (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8"
+                "link": "http://31.148.5.241/kanal_4/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8"
+                "link": "http://31.148.5.241/kanal_4/index.m3u8"
             }
         ]
     },
@@ -7530,20 +7474,6 @@
             {
                 "name": "URL",
                 "link": "https://jmp2.uk/plu-67f960680072d6b187a0682e.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Nurafshon TV (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8"
             }
         ]
     },

@@ -421,6 +421,20 @@
     },
     {
         "id": null,
+        "name": "Kameme TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://kamemetv.co.ke/hls/ktv.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://kamemetv.co.ke/hls/ktv.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Kan 11 (1080p)",
         "servers": [
             {
@@ -1037,20 +1051,6 @@
     },
     {
         "id": null,
-        "name": "Kapitan Fantastika (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Kapos TV (1080p)",
         "servers": [
             {
@@ -1387,6 +1387,20 @@
     },
     {
         "id": null,
+        "name": "KBS World (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://31.148.48.15/KBS_World/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://31.148.48.15/KBS_World/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "KBSV 23.1 (720p) [Not 24/7]",
         "servers": [
             {
@@ -1424,20 +1438,6 @@
             {
                 "name": "URL",
                 "link": "https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "KCHTV (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "http://iptv.kchtv.video.makrodigital.com:8081/kchtv/iptv/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "http://iptv.kchtv.video.makrodigital.com:8081/kchtv/iptv/playlist.m3u8"
             }
         ]
     },
@@ -2199,15 +2199,15 @@
     },
     {
         "id": null,
-        "name": "KinoHit (1080p)",
+        "name": "KinoHit (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/kinohit/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/kinohit/mono.m3u8?token=onlinetv"
             }
         ]
     },
@@ -2255,15 +2255,15 @@
     },
     {
         "id": null,
-        "name": "Kinopokaz (1080p)",
+        "name": "Kinopokaz (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8"
+                "link": "http://31.148.48.15/Kinopokaz/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8"
+                "link": "http://31.148.48.15/Kinopokaz/index.m3u8"
             }
         ]
     },
@@ -2325,29 +2325,29 @@
     },
     {
         "id": null,
-        "name": "Kinosvidanie (1080p)",
+        "name": "Kinosvidanie (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv"
             }
         ]
     },
     {
         "id": null,
-        "name": "Kinoteatr (1080p)",
+        "name": "Kinoteatr (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8"
+                "link": "http://185.121.1.163:8083/Kinoteatr/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8"
+                "link": "http://185.121.1.163:8083/Kinoteatr/index.m3u8"
             }
         ]
     },
@@ -3482,20 +3482,6 @@
             {
                 "name": "URL",
                 "link": "http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Kuhnya (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8"
             }
         ]
     },

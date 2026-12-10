@@ -509,20 +509,6 @@
     },
     {
         "id": null,
-        "name": "Madaniyat va ma'rifat (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Made In Hollywood (720p)",
         "servers": [
             {
@@ -588,6 +574,20 @@
             {
                 "name": "URL",
                 "link": "https://stream.maestrat.tv/hls/stream.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "MaEzer Semay TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://vdo6.instainternet.com:3950/live/uzbtmfpnlive.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://vdo6.instainternet.com:3950/live/uzbtmfpnlive.m3u8"
             }
         ]
     },
@@ -1013,20 +1013,6 @@
     },
     {
         "id": null,
-        "name": "Mahalla (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "MahdawiounTV (1080p) [Geo-blocked]",
         "servers": [
             {
@@ -1120,20 +1106,6 @@
             {
                 "name": "URL",
                 "link": "https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Majestad Television (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://videoserver.tmcreativos.com:19360/majestadtv/majestadtv.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://videoserver.tmcreativos.com:19360/majestadtv/majestadtv.m3u8"
             }
         ]
     },
@@ -1246,20 +1218,6 @@
             {
                 "name": "URL",
                 "link": "http://makomedia.mikrohalo.hu/hls/makotv.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Makon TV (576i)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8"
             }
         ]
     },
@@ -2100,6 +2058,20 @@
             {
                 "name": "URL",
                 "link": "https://vivo.solumedia.com:19360/masfm/masfm.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Mas Network Television (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8"
             }
         ]
     },
@@ -3939,6 +3911,20 @@
     },
     {
         "id": null,
+        "name": "Mediavision TV (576i)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "MediBizTV (720p)",
         "servers": [
             {
@@ -4074,34 +4060,6 @@
             {
                 "name": "URL",
                 "link": "http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Mega (Spain) (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/mega.mpd"
-            },
-            {
-                "name": "URL",
-                "link": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/mega.mpd"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Mega (Spain) HD (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://ignac16.github.io/voxel-tv-streams/mega.mpd"
-            },
-            {
-                "name": "URL",
-                "link": "https://ignac16.github.io/voxel-tv-streams/mega.mpd"
             }
         ]
     },
@@ -4303,15 +4261,15 @@
     },
     {
         "id": null,
-        "name": "MEGOGO Sport (1080p)",
+        "name": "MEGOGO Sport",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://5.188.159.128:8070/megogo_sport/index.m3u8"
+                "link": "http://194.213.121.1:4321/udp/228.0.0.19:1234"
             },
             {
                 "name": "URL",
-                "link": "http://5.188.159.128:8070/megogo_sport/index.m3u8"
+                "link": "http://194.213.121.1:4321/udp/228.0.0.19:1234"
             }
         ]
     },
@@ -4382,20 +4340,6 @@
             {
                 "name": "URL",
                 "link": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Mel Radio TV (360p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://eu1.servers10.com:8081/8334/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://eu1.servers10.com:8081/8334/index.m3u8"
             }
         ]
     },
@@ -5297,15 +5241,15 @@
     },
     {
         "id": null,
-        "name": "Milliy (1080p)",
+        "name": "Milliy (480p) [Not 24/7]",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8"
+                "link": "http://milliy.tv/hls/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8"
+                "link": "http://milliy.tv/hls/index.m3u8"
             }
         ]
     },
@@ -5479,20 +5423,6 @@
     },
     {
         "id": null,
-        "name": "Mir (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Mir +2 (540p) [Not 24/7]",
         "servers": [
             {
@@ -5539,11 +5469,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8"
+                "link": "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8"
+                "link": "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8"
             }
         ]
     },
@@ -6435,11 +6365,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netkbrqp0d5-1689"
+                "link": "https://prodigyliquise.ddns.net/kbrqp0d5-1689"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netkbrqp0d5-1689"
+                "link": "https://prodigyliquise.ddns.net/kbrqp0d5-1689"
             }
         ]
     },
@@ -6491,11 +6421,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8"
+                "link": "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8"
+                "link": "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8"
             }
         ]
     },
@@ -6771,11 +6701,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://ventdelnord.tv:8080/mola/directe.m3u8"
+                "link": "https://ventdelnord.tv:8080/mola/directe.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://ventdelnord.tv:8080/mola/directe.m3u8"
+                "link": "https://ventdelnord.tv:8080/mola/directe.m3u8"
             }
         ]
     },
@@ -7415,11 +7345,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netsv7a4sfc-9210"
+                "link": "https://prodigyliquise.ddns.net/sv7a4sfc-9210"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netsv7a4sfc-9210"
+                "link": "https://prodigyliquise.ddns.net/sv7a4sfc-9210"
             }
         ]
     },
@@ -7667,11 +7597,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netgzli3jta-570"
+                "link": "https://prodigyliquise.ddns.net/gzli3jta-570"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netgzli3jta-570"
+                "link": "https://prodigyliquise.ddns.net/gzli3jta-570"
             }
         ]
     },
@@ -7709,11 +7639,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.net1gv2rhxc-4292"
+                "link": "https://prodigyliquise.ddns.net/1gv2rhxc-4292"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.net1gv2rhxc-4292"
+                "link": "https://prodigyliquise.ddns.net/1gv2rhxc-4292"
             }
         ]
     },
@@ -7751,11 +7681,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netwtnngz3p-4867"
+                "link": "https://prodigyliquise.ddns.net/wtnngz3p-4867"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netwtnngz3p-4867"
+                "link": "https://prodigyliquise.ddns.net/wtnngz3p-4867"
             }
         ]
     },
@@ -7807,11 +7737,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netvowrwhdn-2491"
+                "link": "https://prodigyliquise.ddns.net/vowrwhdn-2491"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netvowrwhdn-2491"
+                "link": "https://prodigyliquise.ddns.net/vowrwhdn-2491"
             }
         ]
     },
@@ -7835,11 +7765,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netb6a3cjbx-9022"
+                "link": "https://prodigyliquise.ddns.net/b6a3cjbx-9022"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netb6a3cjbx-9022"
+                "link": "https://prodigyliquise.ddns.net/b6a3cjbx-9022"
             }
         ]
     },
@@ -8423,11 +8353,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netm7dxbt6s-6381"
+                "link": "https://prodigyliquise.ddns.net/m7dxbt6s-6381"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netm7dxbt6s-6381"
+                "link": "https://prodigyliquise.ddns.net/m7dxbt6s-6381"
             }
         ]
     },
@@ -9385,15 +9315,15 @@
     },
     {
         "id": null,
-        "name": "Multilandia (1080p)",
+        "name": "Multilandia (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8"
+                "link": "https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv"
             }
         ]
     },
@@ -9875,29 +9805,15 @@
     },
     {
         "id": null,
-        "name": "Muz TV Uzbekistan (1080p)",
+        "name": "Muz-TV (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8"
+                "link": "http://31.148.5.241/kanal_20/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Muz-TV (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8"
+                "link": "http://31.148.5.241/kanal_20/index.m3u8"
             }
         ]
     },
@@ -9987,15 +9903,15 @@
     },
     {
         "id": null,
-        "name": "Muzyka Pervogo (1080p)",
+        "name": "Muzyka Pervogo (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8"
+                "link": "http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8"
+                "link": "http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8"
             }
         ]
     },
@@ -10164,20 +10080,6 @@
             {
                 "name": "URL",
                 "link": "http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "MY5 (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8"
             }
         ]
     },

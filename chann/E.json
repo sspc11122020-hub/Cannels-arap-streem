@@ -575,15 +575,29 @@
     },
     {
         "id": null,
+        "name": "Ecua Stereo Radio TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Ecuador TV (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://45.224.97.181:9999/EcuadorTV/index.m3u8"
+                "link": "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://45.224.97.181:9999/EcuadorTV/index.m3u8"
+                "link": "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8"
             }
         ]
     },
@@ -607,11 +621,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://45.171.108.253:8888/ECUAVISA/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a2cl/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://45.171.108.253:8888/ECUAVISA/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a2cl/index.m3u8"
             }
         ]
     },
@@ -1205,20 +1219,6 @@
     },
     {
         "id": null,
-        "name": "El Sol Network TV (1080p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://tv.wracanal10.com:3025/live/elsoltvlive.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://tv.wracanal10.com:3025/live/elsoltvlive.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "El Sonorense (1080p) [Not 24/7]",
         "servers": [
             {
@@ -1326,6 +1326,20 @@
             {
                 "name": "URL",
                 "link": "http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ElCanal.co (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://edge.teveo.net/live/AeABskqaIsX1WZKZS3r45zTVRuvVFlIj3DyBnnUwbuU4zTF2AeO8WR7LUmMWN1uQvJ40x8117Npbd9NnklFPpzNXIENSbFHRowiangOw2pQiIc6lmg/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://edge.teveo.net/live/AeABskqaIsX1WZKZS3r45zTVRuvVFlIj3DyBnnUwbuU4zTF2AeO8WR7LUmMWN1uQvJ40x8117Npbd9NnklFPpzNXIENSbFHRowiangOw2pQiIc6lmg/playlist.m3u8"
             }
         ]
     },
@@ -1475,11 +1489,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netpw0y0gzx-7614"
+                "link": "https://prodigyliquise.ddns.net/pw0y0gzx-7614"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netpw0y0gzx-7614"
+                "link": "https://prodigyliquise.ddns.net/pw0y0gzx-7614"
             }
         ]
     },
@@ -1531,11 +1545,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netytjrtde4-6087"
+                "link": "https://prodigyliquise.ddns.net/ytjrtde4-6087"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netytjrtde4-6087"
+                "link": "https://prodigyliquise.ddns.net/ytjrtde4-6087"
             }
         ]
     },
@@ -1587,11 +1601,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netboc7cv4y-6161"
+                "link": "https://prodigyliquise.ddns.net/boc7cv4y-6161"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netboc7cv4y-6161"
+                "link": "https://prodigyliquise.ddns.net/boc7cv4y-6161"
             }
         ]
     },
@@ -2031,15 +2045,15 @@
     },
     {
         "id": null,
-        "name": "English Club TV (576i)",
+        "name": "English Club TV",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8"
+                "link": "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8"
+                "link": "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8"
             }
         ]
     },
@@ -3179,11 +3193,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.neto9bl8cai-7223"
+                "link": "https://prodigyliquise.ddns.net/o9bl8cai-7223"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.neto9bl8cai-7223"
+                "link": "https://prodigyliquise.ddns.net/o9bl8cai-7223"
             }
         ]
     },
@@ -4179,11 +4193,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netmftslez4-3364"
+                "link": "https://prodigyliquise.ddns.net/mftslez4-3364"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netmftslez4-3364"
+                "link": "https://prodigyliquise.ddns.net/mftslez4-3364"
             }
         ]
     },
@@ -4193,11 +4207,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netu2zt5c5h-1214"
+                "link": "https://prodigyliquise.ddns.net/u2zt5c5h-1214"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netu2zt5c5h-1214"
+                "link": "https://prodigyliquise.ddns.net/u2zt5c5h-1214"
             }
         ]
     },
@@ -5085,15 +5099,15 @@
     },
     {
         "id": null,
-        "name": "Euronews Russian (1080p)",
+        "name": "Euronews Russian (720p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8"
+                "link": "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8"
+                "link": "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8"
             }
         ]
     },
@@ -5905,15 +5919,15 @@
     },
     {
         "id": null,
-        "name": "EUTV (720p)",
+        "name": "EUTV (1080p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
+                "link": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
+                "link": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8"
             }
         ]
     },

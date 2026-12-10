@@ -173,11 +173,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://prodigyliquise.ddns.netc08i94j7-8999"
+                "link": "https://prodigyliquise.ddns.net/c08i94j7-8999"
             },
             {
                 "name": "URL",
-                "link": "https://prodigyliquise.ddns.netc08i94j7-8999"
+                "link": "https://prodigyliquise.ddns.net/c08i94j7-8999"
             }
         ]
     },
@@ -1275,6 +1275,20 @@
     },
     {
         "id": null,
+        "name": "Radio Online EC (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Radio Panoramica (720p)",
         "servers": [
             {
@@ -1382,6 +1396,20 @@
             {
                 "name": "URL",
                 "link": "https://panel.tvstream.cl:1936/8046/8046/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Radio Rocafuerte TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8"
             }
         ]
     },
@@ -4663,20 +4691,6 @@
     },
     {
         "id": null,
-        "name": "Renessans TV (576p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1221/tracks-v1a1/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Reno 911",
         "servers": [
             {
@@ -5013,15 +5027,15 @@
     },
     {
         "id": null,
-        "name": "Retro (1080p)",
+        "name": "Retro (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8"
+                "link": "http://176.118.197.101/Retro/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8"
+                "link": "http://176.118.197.101/Retro/index.m3u8"
             }
         ]
     },
@@ -5358,6 +5372,20 @@
             {
                 "name": "URL",
                 "link": "https://edge12.vedge.infomaniak.com/livecast/ik:livehautetension/manifest.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Riah TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://tv.riahstudio.com/live.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://tv.riahstudio.com/live.m3u8"
             }
         ]
     },
@@ -6151,15 +6179,15 @@
     },
     {
         "id": null,
-        "name": "Rodnoe Kino (1080p)",
+        "name": "Rodnoe Kino (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8"
+                "link": "http://31.148.48.15/Rodnoe_kino/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8"
+                "link": "http://31.148.48.15/Rodnoe_kino/index.m3u8"
             }
         ]
     },
@@ -7583,11 +7611,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://45.171.108.253:8888/RTS/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a19l/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://45.171.108.253:8888/RTS/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a19l/index.m3u8"
             }
         ]
     },
@@ -7779,11 +7807,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://45.224.97.181:9999/RTU/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a22c/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://45.224.97.181:9999/RTU/index.m3u8"
+                "link": "http://186.33.57.100:8000/play/a22c/index.m3u8"
             }
         ]
     },
@@ -8577,11 +8605,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8"
+                "link": "http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8"
+                "link": "http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8"
             }
         ]
     },
@@ -8731,11 +8759,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8"
+                "link": "https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8"
+                "link": "https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8"
             }
         ]
     },
@@ -9119,15 +9147,15 @@
     },
     {
         "id": null,
-        "name": "Ryzhiy (576i)",
+        "name": "Ryzhiy (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8"
+                "link": "http://31.148.48.15/Rizhiy/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8"
+                "link": "http://31.148.48.15/Rizhiy/index.m3u8"
             }
         ]
     },

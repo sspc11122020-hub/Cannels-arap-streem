@@ -435,20 +435,6 @@
     },
     {
         "id": null,
-        "name": "Ici Radio-Canada Tele CFHD-DT (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Ici Radio-Canada Tele CJBR-DT [Geo-blocked]",
         "servers": [
             {
@@ -1275,20 +1261,6 @@
     },
     {
         "id": null,
-        "name": "Imperio TV Canal 6 (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://live21.bozztv.com/akamaissh101/ssh101/imperiotvcanal6/playlist.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://live21.bozztv.com/akamaissh101/ssh101/imperiotvcanal6/playlist.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Impossible Quiz Show (1080p)",
         "servers": [
             {
@@ -1541,15 +1513,15 @@
     },
     {
         "id": null,
-        "name": "Indiyskoye Kino (1080p)",
+        "name": "Indiyskoye Kino (576p)",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8"
+                "link": "http://188.113.190.12/329/index.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8"
+                "link": "http://188.113.190.12/329/index.m3u8"
             }
         ]
     },
@@ -1788,20 +1760,6 @@
             {
                 "name": "URL",
                 "link": "https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
-        "name": "Insayt TV (2160p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8"
             }
         ]
     },
