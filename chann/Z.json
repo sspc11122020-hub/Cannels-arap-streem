@@ -1,5 +1,303 @@
 [
     {
+        "id": null,
+        "name": "Z (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream.ztv.zp.ua/hls/live.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream.ztv.zp.ua/hls/live.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Za! TV (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://streaming.televizor-24-tochka.ru/live/25.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://streaming.televizor-24-tochka.ru/live/25.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zabb Channel (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://vdo.plathong.net/flash7057/flash7057/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://vdo.plathong.net/flash7057/flash7057/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zagorodnaya Zhizn (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://185.57.68.33/40/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://185.57.68.33/40/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zagros TV (Iran) (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://ncdn.telewebion.ir/zagros/live/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://ncdn.telewebion.ir/zagros/live/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zagros TV (Iraq) (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zainabia Channel",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zalaegerszegi TV (360p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zapad 24 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zapadoslovenska TV",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://dash2.antik.sk/live/test_zapadoslovenska/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://dash2.antik.sk/live/test_zapadoslovenska/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zapping sports",
+        "servers": [
+            {
+                "name": "URL1",
+                "link": "https://104game.click/player/1/86"
+            },
+            {
+                "name": "URL2",
+                "link": "https://104game.click/player/2/86"
+            },
+            {
+                "name": "URL3",
+                "link": "https://104game.click/player/3/86"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zaracay TV (1080p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://video2.makrodigital.com/zaracay/zaracay/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://video2.makrodigital.com/zaracay/zaracay/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zarin TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://fl1002.bozztv.com/gf-zarintv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://fl1002.bozztv.com/gf-zarintv/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zarok TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZAS TV",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cloud5.zastv.net/hls/zastv.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cloud5.zastv.net/hls/zastv.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZAZ (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZB Bhakti (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://server.zillarbarta.com/zbbhakti/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://server.zillarbarta.com/zbbhakti/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZB Cartoon (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://server.zillarbarta.com/zbcatun/video.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://server.zillarbarta.com/zbcatun/video.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZB Cinema (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://server.zillarbarta.com/ZBCINEMA/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://server.zillarbarta.com/ZBCINEMA/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZB Music (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://server.zillarbarta.com/zbmusic/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://server.zillarbarta.com/zbmusic/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZDF",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8"
+            }
+        ]
+    },
+    {
         "id": 727,
         "name": "ZDF DE",
         "servers": [
@@ -14,16 +312,660 @@
         ]
     },
     {
-        "id": 393,
+        "id": null,
+        "name": "ZDF FHD DE",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=ZDF%20FHD%20DE&code=&user=cdnlivetv&plan=free"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=ZDF%20FHD%20DE&code=&user=cdnlivetv&plan=free"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZDF HD (540p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZDF Info HD DE",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=ZDF%20Info%20HD%20DE&code=&user=cdnlivetv&plan=free"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=ZDF%20Info%20HD%20DE&code=&user=cdnlivetv&plan=free"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZDFinfo (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZDFneo (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zdorovoe TV (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://31.148.48.15/Zdorovoe_TV/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://31.148.48.15/Zdorovoe_TV/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zece TV",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://zecetv.ilink.ro:8088/hls/live.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://zecetv.ilink.ro:8088/hls/live.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee 24 Ghanta",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee 24 Kalak (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee 24 Taas (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Bangla HD (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Bharat (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Bihar Jharkhand (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Business (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Cine Classic (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Cinema HD (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Comedy Nation (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Delhi NCR Haryana (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Dil Se (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg00862-amg00862c6-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c6-amgplt0173/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg00862-amg00862c6-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c6-amgplt0173/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Horror Nights (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c7-amgplt0173/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c7-amgplt0173/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Kannada HD (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+            },
+            {
+                "name": "URL",
+                "link": "https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Kannada News (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Madhya Pradesh Chhattisgarh (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Marathi HD (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee News (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Nung (1080p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg17931-zee-amg17931c4-samsung-th-5592.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeenung-samsungth/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg17931-zee-amg17931c4-samsung-th-5592.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeenung-samsungth/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee One (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee One French (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee One German (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://e4955b54.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://e4955b54.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Punjab Haryana Himachal (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65eed269-2f3a-4dd0-ac89-d18959af28e3/main.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65eed269-2f3a-4dd0-ac89-d18959af28e3/main.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Rajasthan (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee South Flix (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Telugu HD (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Telugu News (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d116gfrn8orazi.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjcxOTc5NzJ9.O4qmdMPbHwKrCg6hFXvD70vjSPWKQd0a7NrjmFdeMB8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d116gfrn8orazi.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjcxOTc5NzJ9.O4qmdMPbHwKrCg6hFXvD70vjSPWKQd0a7NrjmFdeMB8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee TV Asia Pacific (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zee Uttar Pradesh/Uttarakhand (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://duw35ict5q7th.cloudfront.net/index_3.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://duw35ict5q7th.cloudfront.net/index_3.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zeleve TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live-evg11.tv360.bitel.com.pe/bitel/zeleve/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live-evg11.tv360.bitel.com.pe/bitel/zeleve/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "zenith (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live.azenagroup.com/zenith/index.ll.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live.azenagroup.com/zenith/index.ll.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZenLIFE by Stingray (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZFM Zoetermeer TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://zfmzoetermeer.nl/live/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://zfmzoetermeer.nl/live/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zhejiang International Channel",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zhejiang Satellite TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zhivaya Planeta (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://31.148.48.15/Zhivaya_Planeta/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://31.148.48.15/Zhivaya_Planeta/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zhivi! (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://31.148.48.15/Zhivi/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://31.148.48.15/Zhivi/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZICO TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Ziggo Sport 1 NL",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://tvnow247.top/embed/393/"
+                "link": "https://prodigyliquise.ddns.net/igt9rkg7-6621"
             },
             {
                 "name": "URL",
-                "link": "https://tvnow247.top/embed/393/"
+                "link": "https://prodigyliquise.ddns.net/igt9rkg7-6621"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Ziggo Sport 2 FHD NL",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%202%20FHD%20NL&code=&user=cdnlivetv&plan=free"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%202%20FHD%20NL&code=&user=cdnlivetv&plan=free"
             }
         ]
     },
@@ -42,6 +984,34 @@
         ]
     },
     {
+        "id": null,
+        "name": "Ziggo Sport 3 FHD NL",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%203%20FHD%20NL&code=&user=cdnlivetv&plan=free"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%203%20FHD%20NL&code=&user=cdnlivetv&plan=free"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Ziggo Sport 4 FHD NL",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%204%20FHD%20NL&code=&user=cdnlivetv&plan=free"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%204%20FHD%20NL&code=&user=cdnlivetv&plan=free"
+            }
+        ]
+    },
+    {
         "id": 396,
         "name": "Ziggo Sport 4 NL",
         "servers": [
@@ -52,6 +1022,20 @@
             {
                 "name": "URL",
                 "link": "https://tvnow247.top/embed/396/"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Ziggo Sport 5 FHD NL",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%205%20FHD%20NL&code=&user=cdnlivetv&plan=free"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%205%20FHD%20NL&code=&user=cdnlivetv&plan=free"
             }
         ]
     },
@@ -70,6 +1054,20 @@
         ]
     },
     {
+        "id": null,
+        "name": "Ziggo Sport 6 FHD NL",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%206%20FHD%20NL&code=&user=cdnlivetv&plan=free"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%206%20FHD%20NL&code=&user=cdnlivetv&plan=free"
+            }
+        ]
+    },
+    {
         "id": 901,
         "name": "Ziggo Sport 6 NL",
         "servers": [
@@ -80,6 +1078,370 @@
             {
                 "name": "URL",
                 "link": "https://tvnow247.top/embed/901/"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZillarBarta News (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://server.zillarbarta.com/zillarbarta/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://server.zillarbarta.com/zillarbarta/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zinc Nombre TV (720p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://5790d294af2dc.streamlock.net/zincnombretv/live/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://5790d294af2dc.streamlock.net/zincnombretv/live/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zindagi TV (576p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zingabad (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream.ottlive.co.in/zingabad/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream.ottlive.co.in/zingabad/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zitata TV",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live.zitata.tv/direct-hls/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live.zitata.tv/direct-hls/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZIZ TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://media.slactech.com:1936/ZIZDirect/ZIZDirect/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://media.slactech.com:1936/ZIZDirect/ZIZDirect/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zjarr TV (360p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://zjarr.future.al/hls/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://zjarr.future.al/hls/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZNS-TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://zns-edge1.streamcomedia.cloud/znstv13/zns1080p_stream/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://zns-edge1.streamcomedia.cloud/znstv13/zns1080p_stream/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZO!34 (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://video.uitzending.tv:19360/zo34/zo34.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://video.uitzending.tv:19360/zo34/zo34.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zodiak TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://ranacable.duckdns.org/ZodiakTv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://ranacable.duckdns.org/ZodiakTv/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zona Latina (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://45.170.130.224:8000/play/a00x/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://45.170.130.224:8000/play/a00x/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zona Music TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://acceso.radiosportstv.online:3022/stream/play.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://acceso.radiosportstv.online:3022/stream/play.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zona Play TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://tv1.mediacp.eu:3131/live/dilxbgxylive.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://tv1.mediacp.eu:3131/live/dilxbgxylive.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zonavision TV (720p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://ds.tvabierta.net/memfs/b295f254-7af9-45e4-bfc6-7e0bba41929d.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://ds.tvabierta.net/memfs/b295f254-7af9-45e4-bfc6-7e0bba41929d.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zoo TV (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://31.148.48.15/Zoo_TV/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://31.148.48.15/Zoo_TV/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zoom (Colombia) (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://138.121.15.230:9002/ZOOM/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://138.121.15.230:9002/ZOOM/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zoom (India) (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "ZooMoo (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://zoomoo-samsungau.amagi.tv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://zoomoo-samsungau.amagi.tv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zoopark (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://fs.uplink.kz/zoopark/mono.m3u8?token=onlinetv"
+            },
+            {
+                "name": "URL",
+                "link": "https://fs.uplink.kz/zoopark/mono.m3u8?token=onlinetv"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zuglo TV (360p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zuraca TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zurqui TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zvezda (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://51.158.144.33:2021/zvezda/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://51.158.144.33:2021/zvezda/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zvezda HD (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zvezda Plus HD (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Zwei Music Television",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://zweiapp.b-cdn.net/1080p/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://zweiapp.b-cdn.net/1080p/index.m3u8"
             }
         ]
     }

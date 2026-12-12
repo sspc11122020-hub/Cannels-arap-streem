@@ -1303,20 +1303,6 @@
     },
     {
         "id": null,
-        "name": "Heliconia Radio TV (720p)",
-        "servers": [
-            {
-                "name": "Main Server",
-                "link": "https://eu1.servers10.com:8081/8178/index.m3u8"
-            },
-            {
-                "name": "URL",
-                "link": "https://eu1.servers10.com:8081/8178/index.m3u8"
-            }
-        ]
-    },
-    {
-        "id": null,
         "name": "Hell's Kitchen (1080p)",
         "servers": [
             {
@@ -2353,15 +2339,15 @@
     },
     {
         "id": null,
-        "name": "HLCG-DTV (360p) [Not 24/7]",
+        "name": "HLCG-DTV",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8"
+                "link": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8"
             },
             {
                 "name": "URL",
-                "link": "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8"
+                "link": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8"
             }
         ]
     },
@@ -3165,6 +3151,20 @@
     },
     {
         "id": null,
+        "name": "Horizons Wild (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://190.60.41.52:25000/play/a05m/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://190.60.41.52:25000/play/a05m/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
         "name": "Horoshee Kino (720p)",
         "servers": [
             {
@@ -3841,11 +3841,11 @@
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://directo.huelvatv.com/memfs/0dec2061-5983-4369-95c7-3636aa08975b.m3u8"
+                "link": "https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8"
             },
             {
                 "name": "URL",
-                "link": "https://directo.huelvatv.com/memfs/0dec2061-5983-4369-95c7-3636aa08975b.m3u8"
+                "link": "https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8"
             }
         ]
     },

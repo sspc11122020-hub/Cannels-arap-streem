@@ -1,5 +1,1549 @@
 [
     {
+        "id": null,
+        "name": "W Polsce PL (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "W Shopping (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "W-Sport",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://88.212.7.14/live/wsport_atk/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://88.212.7.14/live/wsport_atk/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "W14DK-D 14.1 (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://2-fss-2.streamhoster.com/pl_118/amlst:204972-1949480/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://2-fss-2.streamhoster.com/pl_118/amlst:204972-1949480/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "W14DK-D 14.2 (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "W24 (720p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "w9",
+        "servers": [
+            {
+                "name": "URL1",
+                "link": "https://104game.click/player/1/27"
+            },
+            {
+                "name": "URL2",
+                "link": "https://104game.click/player/2/27"
+            },
+            {
+                "name": "URL3",
+                "link": "https://104game.click/player/3/27"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "W9 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Waar TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WACX 55.1 (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://6305c8676ce84.streamlock.net/live/live/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://6305c8676ce84.streamlock.net/live/live/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Waffi TV (240p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e0885d428bea69e372309657f3bd895f.sdp/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e0885d428bea69e372309657f3bd895f.sdp/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wah Punjabi (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://yuppnimrestreammum.akamaized.net/181224/smil:wahpunjabi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+            },
+            {
+                "name": "URL",
+                "link": "https://yuppnimrestreammum.akamaized.net/181224/smil:wahpunjabi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wairarapa TV (1080p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream1.np.co.nz/WAITVABR/WAITVABR/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream1.np.co.nz/WAITVABR/WAITVABR/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Waldivision Internacional",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://media.streambrothers.com:19360/8308/8308.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://media.streambrothers.com:19360/8308/8308.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Walker Texas Ranger",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wan Luo TV (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wap TV (720p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://newproxy3.vidivu.tv/waptv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://newproxy3.vidivu.tv/waptv/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WAPA America",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://prodigyliquise.ddns.net/mi0i094s-121"
+            },
+            {
+                "name": "URL",
+                "link": "https://prodigyliquise.ddns.net/mi0i094s-121"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WAPA Deportes",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://prodigyliquise.ddns.net/aataox5b-8264"
+            },
+            {
+                "name": "URL",
+                "link": "https://prodigyliquise.ddns.net/aataox5b-8264"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WAPA-TV 4.1 (1080p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wapa.hostless.app/WAPA-TV-4-1.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wapa.hostless.app/WAPA-TV-4-1.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WAPA-TV 4.2 (720p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wapa.hostless.app/WAPA-TV-4-2.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wapa.hostless.app/WAPA-TV-4-2.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wapp (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream.wapptv.cl/video/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream.wapptv.cl/video/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Warner Channel (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnbarinas.tvzamora.com/warner/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnbarinas.tvzamora.com/warner/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Warner Channel Colombia (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://38.134.250.110:8000/play/a029/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://38.134.250.110:8000/play/a029/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Warner Channel Mexico (1080p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Warner Channel South",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Warner TV (Czech Republic)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://88.212.15.50/live/warner_tv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://88.212.15.50/live/warner_tv/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Warner TV (Romania) (576i)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://91.235.165.117:8001/play/a08h/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://91.235.165.117:8001/play/a08h/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Waseb TV (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://103.250.28.74:8000/play/a04k/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://103.250.28.74:8000/play/a04k/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wata Vision (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Watan TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Watar Radio (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Watar TV (720p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://htvint.mada.ps:8889/orient/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://htvint.mada.ps:8889/orient/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WATC-DT 57.1 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://tgn2.bozztv.com/watc57/watc57-1/watc57-1/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://tgn2.bozztv.com/watc57/watc57-1/watc57-1/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WATC-DT 57.2 (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://uni01rtmp.tulix.tv/watc57-2/watc57-2/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://uni01rtmp.tulix.tv/watc57-2/watc57-2/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Watch it KID! (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Watch it Scream! (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WaterBear (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wattan TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://htvmada.mada.ps:4443/wattan/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://htvmada.mada.ps:4443/wattan/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wavez FM",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Way TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wayanad Vision (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://online.wayanadvision.in/hls/wayanadvision.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://online.wayanadvision.in/hls/wayanadvision.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wayanad Vision Movies (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://online.wayanadvision.in/hls/wvmovies.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://online.wayanadvision.in/hls/wvmovies.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wayanad Vision Plus (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://online.wayanadvision.in/hls/streaming1.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://online.wayanadvision.in/hls/streaming1.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Waypoint TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://waypoint-waypointtv-firetv.amagi.tv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://waypoint-waypointtv-firetv.amagi.tv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wayra TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wazobia Max TV Nigeria (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wazobia.live:8333/channel/wmax.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wazobia.live:8333/channel/wmax.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wazobia Max TV Port-Harcourt (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wazobia.live:8333/channel/wmaxph.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wazobia.live:8333/channel/wmaxph.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WBC TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WBTV 64.1 (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WCETV Digital Channel 31.8",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WCLO 50.1 (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream.nuevavidafm.net:3937/live/nuevavidalive.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream.nuevavidafm.net:3937/live/nuevavidalive.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WCOT (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream.talgov.net/WCOT/smil:WCOT.smil/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream.talgov.net/WCOT/smil:WCOT.smil/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WDR 1 Live (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WDR Fernsehen (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WDR Fernsehen Aachen (720p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018019-b/wdrlz_aachen/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018019-b/wdrlz_aachen/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WDR Fernsehen Bielefeld (720p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018026-b/wdrlz_bielefeld/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018026-b/wdrlz_bielefeld/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WDR Fernsehen Bonn (720p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018021-b/wdrlz_bonn/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018021-b/wdrlz_bonn/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WDR Fernsehen Dortmund (720p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018022-b/wdrlz_dortmund/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018022-b/wdrlz_dortmund/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WDR Fernsehen Duisburg (720p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018024-b/wdrlz_duisburg/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018024-b/wdrlz_duisburg/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WDR Fernsehen Dusseldorf (720p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018023-b/wdrlz_duesseldorf/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018023-b/wdrlz_duesseldorf/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WDR Fernsehen Essen (720p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018027-b/wdrlz_essen/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018027-b/wdrlz_essen/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WDR Fernsehen Munster (720p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018025-b/wdrlz_muensterland/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018025-b/wdrlz_muensterland/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WDR Fernsehen Siegen (720p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018020-b/wdrlz_siegen/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018020-b/wdrlz_siegen/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WDR Fernsehen Wuppertal (720p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018028-b/wdrlz_wuppertal/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wdrlokalzeit.akamaized.net/hls/live/2018028-b/wdrlz_wuppertal/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "We TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://23.237.104.106:8080/USA_WE_TV/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://23.237.104.106:8080/USA_WE_TV/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WeatherNation (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://aka-live1050.delivery.roku.com/90ba101a-eef0-4c48-b464-b5ef935b5dcb/t2-origin/out/v1/live.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://aka-live1050.delivery.roku.com/90ba101a-eef0-4c48-b464-b5ef935b5dcb/t2-origin/out/v1/live.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Weathernews (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WeatherSpy (Australia) (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://jukin-weatherspy-2-au.samsung.wurl.tv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://jukin-weatherspy-2-au.samsung.wurl.tv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WeatherSpy (India) (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WeatherSpy (Mexico) (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://jukin-weatherspy-2-mx.samsung.wurl.tv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://jukin-weatherspy-2-mx.samsung.wurl.tv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WeatherSpy (United States) (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d12gab6t5iutxf.cloudfront.net/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d12gab6t5iutxf.cloudfront.net/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wedding TV",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream.cp.ets-sistemi.it:1936/profservtv/profservtv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream.cp.ets-sistemi.it:1936/profservtv/profservtv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "wedotv Amor (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "wedotv Big Stories (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "wedotv Cars (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "wedotv Movies UK (1080p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Weeds & Nurse Jackie (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://jmp2.uk/plu-688a44cf5d73ec0a3f49718b.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://jmp2.uk/plu-688a44cf5d73ec0a3f49718b.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WeertFM TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://ms2.mx-cd.net/tv/151-573495/WeertFM_TV.smil/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://ms2.mx-cd.net/tv/151-573495/WeertFM_TV.smil/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WeHoTV (360p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/weho/G0161_004/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/weho/G0161_004/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Welat TV (1080i)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream.badinan.xyz/welat/tv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream.badinan.xyz/welat/tv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WELT",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Welt der Wunder TV (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WELU 8.1 (480p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://video1.getstreamhosting.com:1936/8226/8226/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://video1.getstreamhosting.com:1936/8226/8226/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WEST (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "West Azerbaijan TV (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Western TV",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Westerns 4U (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://181.224.255.210:8001/play/a0rq/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://181.224.255.210:8001/play/a0rq/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WFTS-TV 32.1 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WGGS-TV 16.1",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wggstv16.ddns.net:9953/hls/WGGS1.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wggstv16.ddns.net:9953/hls/WGGS1.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Whakaata Maori (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://i.mjh.nz/.r/maori-tv.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://i.mjh.nz/.r/maori-tv.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Whiplash (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn.whiplash.cc/whiplash/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn.whiplash.cc/whiplash/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Whiplash Cinema (480p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn.whiplash.cc/whiplash-cinema/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn.whiplash.cc/whiplash-cinema/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Whiplash II (480p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn.whiplash.cc/whiplash-2/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn.whiplash.cc/whiplash-2/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "White Channel (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://symc-cdn.violin.co.th:1935/tndedge/whitechannel/chunklist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://symc-cdn.violin.co.th:1935/tndedge/whitechannel/chunklist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "White Plains Community Media (360p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WHOH-TV (360p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream.swagit.com/live-edge/hastingsonhudsonny/smil:std-4x3-1-a/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream.swagit.com/live-edge/hastingsonhudsonny/smil:std-4x3-1-a/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Whole Word TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://mn-nl.mncdn.com/wholewordtv/wholewordtv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://mn-nl.mncdn.com/wholewordtv/wholewordtv/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wiki TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wild 'N Out",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://jmp2.uk/plu-5d48678d34ceb37d3c458a55.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://jmp2.uk/plu-5d48678d34ceb37d3c458a55.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wild at Heart",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://jmp2.uk/plu-60817936fd2d70000763d2b2.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://jmp2.uk/plu-60817936fd2d70000763d2b2.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wild TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WildEarth (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wildfire",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wildfire DK",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://jmp2.uk/plu-62b9b63d3bbe9000073c0a2d.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://jmp2.uk/plu-62b9b63d3bbe9000073c0a2d.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wildfire NO",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://jmp2.uk/plu-62beb7d7fbf54600076abc7b.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://jmp2.uk/plu-62beb7d7fbf54600076abc7b.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Willamette Falls Media Center (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Willax TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://190.93.224.42/WILLAX/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://190.93.224.42/WILLAX/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Williams TV (480p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://79.120.178.90:1935/williams/williamstv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://79.120.178.90:1935/williams/williamstv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Willow (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://tvsen5.aynascope.net/willowhd/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://tvsen5.aynascope.net/willowhd/index.m3u8"
+            }
+        ]
+    },
+    {
         "id": 598,
         "name": "Willow 2 Cricket",
         "servers": [
@@ -14,16 +1558,156 @@
         ]
     },
     {
-        "id": 346,
+        "id": null,
         "name": "Willow Cricket",
         "servers": [
             {
                 "name": "Main Server",
-                "link": "https://tvnow247.top/embed/346/"
+                "link": "https://prodigyliquise.ddns.net/spd8gpoh-6586"
             },
             {
                 "name": "URL",
-                "link": "https://tvnow247.top/embed/346/"
+                "link": "https://prodigyliquise.ddns.net/spd8gpoh-6586"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Willow Cricket 2",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://prodigyliquise.ddns.net/14quawd5-8819"
+            },
+            {
+                "name": "URL",
+                "link": "https://prodigyliquise.ddns.net/14quawd5-8819"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Willow Cricket HD US",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20HD%20US&code=&user=cdnlivetv&plan=free"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20HD%20US&code=&user=cdnlivetv&plan=free"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Willow Sports (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WIMN-TV (1080p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Win Sports",
+        "servers": [
+            {
+                "name": "URL1",
+                "link": "https://streamtp-golden1.click/global1.php?stream=winsports"
+            },
+            {
+                "name": "URL2",
+                "link": "https://streamtp-golden1.click/global2.php?stream=winsports"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Win Sports (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Win Sports +",
+        "servers": [
+            {
+                "name": "URL1",
+                "link": "https://streamtp-golden1.click/global1.php?stream=winplus"
+            },
+            {
+                "name": "URL2",
+                "link": "https://streamtp-golden1.click/global2.php?stream=winplus"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Win Sports + (Op2)",
+        "servers": [
+            {
+                "name": "URL1",
+                "link": "https://streamtp-golden1.click/global1.php?stream=winplus2"
+            },
+            {
+                "name": "URL2",
+                "link": "https://streamtp-golden1.click/global2.php?stream=winplus2"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Win TV (576p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Win+ Futbol (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://190.61.42.218:9000/play/a01s/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://190.61.42.218:9000/play/a01s/index.m3u8"
             }
         ]
     },
@@ -38,6 +1722,700 @@
             {
                 "name": "URL",
                 "link": "https://tvnow247.top/embed/392/"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Window TV (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn.whiplash.cc/whiplash-windowtv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn.whiplash.cc/whiplash-windowtv/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wine Watches & Whiskey (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://w3-orka.b-cdn.net/W3-ORKA/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://w3-orka.b-cdn.net/W3-ORKA/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WINsport",
+        "servers": [
+            {
+                "name": "URL1",
+                "link": "https://104game.click/player/1/82"
+            },
+            {
+                "name": "URL2",
+                "link": "https://104game.click/player/2/82"
+            },
+            {
+                "name": "URL3",
+                "link": "https://104game.click/player/3/82"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WINsport+",
+        "servers": [
+            {
+                "name": "URL1",
+                "link": "https://104game.click/player/1/81"
+            },
+            {
+                "name": "URL2",
+                "link": "https://104game.click/player/2/81"
+            },
+            {
+                "name": "URL3",
+                "link": "https://104game.click/player/3/81"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WION (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wipeout Xtra (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WIPR-TV 6.1 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://streamwipr.pr/hls/stream/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://streamwipr.pr/hls/stream/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wired2FishTV (720p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wire2fish-klowdtv.amagi.tv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wire2fish-klowdtv.amagi.tv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WiseHumanTv (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WITN22 (1080p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://witn.cablecast.tv/live-4/live/live.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://witn.cablecast.tv/live-4/live/live.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WKAQ-TV 2.2 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WLMB (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://rpn.bozztv.com/wlmb/wlmb/wlmb/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://rpn.bozztv.com/wlmb/wlmb/wlmb/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WLNG Radio (410p) [Not 24/7]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://wlngstudiowebcam.srfms.com:1935/wlngstudiowebcam/livestream/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://wlngstudiowebcam.srfms.com:1935/wlngstudiowebcam/livestream/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Women's Sports Network (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wonder (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WooHoo (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://170.83.16.50/WOOHOO/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://170.83.16.50/WOOHOO/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Workpoint TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "World Billiards (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "World Channel (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://world.lls.pbs.org/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://world.lls.pbs.org/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "World Channel WGTV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "World Entertainment TV 42",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://3bb.engatetv.com:25461/hstn/line/147"
+            },
+            {
+                "name": "URL",
+                "link": "http://3bb.engatetv.com:25461/hstn/line/147"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "World Harvest TV (360p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "World of Freesports (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "World Poker Tour (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "World Poker Tour Germany",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://jmp2.uk/plu-5ad9b7aae738977e2c312132.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://jmp2.uk/plu-5ad9b7aae738977e2c312132.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "World Poker Tour Poland (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102"
+            },
+            {
+                "name": "URL",
+                "link": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "World Poker Tour UK (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "World Punjabi TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "World TV Guatemala (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WOS (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://ms2.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://ms2.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WOW Kidz (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+            },
+            {
+                "name": "URL",
+                "link": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WOW Kidz Tamil (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+            },
+            {
+                "name": "URL",
+                "link": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WOW Kidz Telugu (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+            },
+            {
+                "name": "URL",
+                "link": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WOW TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdn-edge1.cef-technology.com/wow/wow_tv/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdn-edge1.cef-technology.com/wow/wow_tv/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WOX TV (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://www.woxtv.net/senal/woxtv.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://www.woxtv.net/senal/woxtv.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WP TV (576i)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "http://92.114.85.87:8002/play/a008/index.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "http://92.114.85.87:8002/play/a008/index.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WPLG 10.1 (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://pubads.g.doubleclick.net/ssai/event/tQD6w9OJQVOobcyV3Dammw/master.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://pubads.g.doubleclick.net/ssai/event/tQD6w9OJQVOobcyV3Dammw/master.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WPS-TV (360p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://2-fss-2.streamhoster.com/pl_120/amlst:203530-1426406/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://2-fss-2.streamhoster.com/pl_120/amlst:203530-1426406/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WSOC Now (1080p) [Geo-blocked]",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreaking-plex/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreaking-plex/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wtv (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WTV Canal 20 (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cootv.cootel.com.ni:8095/Canal40_WTV/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://cootv.cootel.com.ni:8095/Canal40_WTV/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wu Tang Collection (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745"
+            },
+            {
+                "name": "URL",
+                "link": "https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "Wuan+",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WVCU-LP (1080p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WVVH-CD 18.1 (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://2-fss-2.streamhoster.com/pl_138/amlst:207282-6094500/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://2-fss-2.streamhoster.com/pl_138/amlst:207282-6094500/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WWE Network FHD US",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=WWE%20Network%20FHD%20US&code=&user=cdnlivetv&plan=free"
+            },
+            {
+                "name": "URL",
+                "link": "https://cdnlivetv.tv/api/v1/channels/player/?name=WWE%20Network%20FHD%20US&code=&user=cdnlivetv&plan=free"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WWON-TV Channel 48",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://tv2.fastcast4u.com:3943/stream/play.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://tv2.fastcast4u.com:3943/stream/play.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WXTV (480p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8"
+            }
+        ]
+    },
+    {
+        "id": null,
+        "name": "WXWZ-LD 23.1 (720p)",
+        "servers": [
+            {
+                "name": "Main Server",
+                "link": "https://5bf8041cb3fed.streamlock.net/mastvpr/mastvpr/playlist.m3u8"
+            },
+            {
+                "name": "URL",
+                "link": "https://5bf8041cb3fed.streamlock.net/mastvpr/mastvpr/playlist.m3u8"
             }
         ]
     }
